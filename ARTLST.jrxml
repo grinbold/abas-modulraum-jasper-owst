@@ -1,0 +1,1157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="OWSTARTLST" pageWidth="841" pageHeight="595" orientation="Landscape" columnWidth="785" leftMargin="28" rightMargin="28" topMargin="28" bottomMargin="28" uuid="9fa9aa29-21a2-43cf-838f-e34e37efe297">
+	<import value="net.sf.jasperreports.engine.*"/>
+	<import value="java.util.*"/>
+	<import value="net.sf.jasperreports.engine.data.*"/>
+	<field name="arb" class="java.lang.String"/>
+	<field name="builtin_company_name1" class="java.lang.String"/>
+	<field name="builtin_layout_name" class="java.lang.String"/>
+	<field name="date" class="java.lang.String"/>
+	<field name="kbbis" class="java.lang.String"/>
+	<field name="kbvon" class="java.lang.String"/>
+	<field name="klief" class="java.lang.String"/>
+	<field name="klname" class="java.lang.String"/>
+	<field name="klsuch" class="java.lang.String"/>
+	<field name="kozzz" class="java.lang.String"/>
+	<field name="kumbes" class="java.lang.String"/>
+	<field name="mandant" class="java.lang.String"/>
+	<field name="name" class="java.lang.String"/>
+	<field name="page" class="java.lang.String"/>
+	<field name="such65" class="java.lang.String"/>
+	<field name="tabplatz" class="java.lang.String"/>
+	<field name="taname" class="java.lang.String"/>
+	<field name="tanum" class="java.lang.String"/>
+	<field name="tasuch" class="java.lang.String"/>
+	<field name="tbsart" class="java.lang.String"/>
+	<field name="tbstnr" class="java.lang.String"/>
+	<field name="tdbest" class="java.lang.String"/>
+	<field name="tdispoa" class="java.lang.String"/>
+	<field name="tearta" class="java.lang.String"/>
+	<field name="tebez" class="java.lang.String"/>
+	<field name="tefrist" class="java.lang.String"/>
+	<field name="teglt" class="java.lang.String"/>
+	<field name="tehe" class="java.lang.String"/>
+	<field name="teland" class="java.lang.String"/>
+	<field name="tepe" class="java.lang.String"/>
+	<field name="tepr" class="java.lang.String"/>
+	<field name="teprg" class="java.lang.String"/>
+	<field name="terab" class="java.lang.String"/>
+	<field name="tfehe" class="java.lang.String"/>
+	<field name="tfehle" class="java.lang.String"/>
+	<field name="tfepe" class="java.lang.String"/>
+	<field name="tfeple" class="java.lang.String"/>
+	<field name="time" class="java.lang.String"/>
+	<field name="tle" class="java.lang.String"/>
+	<field name="tlief" class="java.lang.String"/>
+	<field name="tlosbild" class="java.lang.String"/>
+	<field name="tlosgr" class="java.lang.String"/>
+	<field name="tlsuch" class="java.lang.String"/>
+	<field name="tmindest" class="java.lang.String"/>
+	<field name="tvbez" class="java.lang.String"/>
+	<field name="tvorlauf" class="java.lang.String"/>
+	<field name="txtkbbis" class="java.lang.String"/>
+	<field name="txtkbvon" class="java.lang.String"/>
+	<field name="txtklief" class="java.lang.String"/>
+	<field name="txtklname" class="java.lang.String"/>
+	<field name="txtklsuch" class="java.lang.String"/>
+	<field name="txtkozzz" class="java.lang.String"/>
+	<field name="txtkumbes" class="java.lang.String"/>
+	<field name="txttabplatz" class="java.lang.String"/>
+	<field name="txttaname" class="java.lang.String"/>
+	<field name="txttanum" class="java.lang.String"/>
+	<field name="txttasuch" class="java.lang.String"/>
+	<field name="txttbsart" class="java.lang.String"/>
+	<field name="txttbstnr" class="java.lang.String"/>
+	<field name="txttdbest" class="java.lang.String"/>
+	<field name="txttdispoa" class="java.lang.String"/>
+	<field name="txttearta" class="java.lang.String"/>
+	<field name="txttebez" class="java.lang.String"/>
+	<field name="txttefrist" class="java.lang.String"/>
+	<field name="txtteglt" class="java.lang.String"/>
+	<field name="txttehe" class="java.lang.String"/>
+	<field name="txtteland" class="java.lang.String"/>
+	<field name="txttepe" class="java.lang.String"/>
+	<field name="txttepr" class="java.lang.String"/>
+	<field name="txtteprg" class="java.lang.String"/>
+	<field name="txtterab" class="java.lang.String"/>
+	<field name="txttfehe" class="java.lang.String"/>
+	<field name="txttfehle" class="java.lang.String"/>
+	<field name="txttfepe" class="java.lang.String"/>
+	<field name="txttfeple" class="java.lang.String"/>
+	<field name="txttle" class="java.lang.String"/>
+	<field name="txttlief" class="java.lang.String"/>
+	<field name="txttlosbild" class="java.lang.String"/>
+	<field name="txttlosgr" class="java.lang.String"/>
+	<field name="txttlsuch" class="java.lang.String"/>
+	<field name="txttmindest" class="java.lang.String"/>
+	<field name="txttvbez" class="java.lang.String"/>
+	<field name="txttvorlauf" class="java.lang.String"/>
+	<field name="txttzuplatz" class="java.lang.String"/>
+	<field name="tzuplatz" class="java.lang.String"/>
+	<field name="user" class="java.lang.String"/>
+	<group name="MaskHeader">
+		<groupHeader>
+			<band height="86">
+				<elementGroup>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="881705e0-1169-4127-aeda-f63971a5a5a9" positionType="Float" mode="Transparent" x="0" y="28" width="152" height="15"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font isBold="true" isItalic="false" isUnderline="false" pdfFontName="Helvetica-Bold" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{txtkbvon}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="20a69c70-213f-44d4-95de-90a35cba31f2" positionType="Float" mode="Transparent" x="153" y="28" width="102" height="15"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{kbvon}]]></textFieldExpression>
+					</textField>
+				</elementGroup>
+				<elementGroup>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="2568b7ae-3322-49ca-81c1-8fbce03d97c9" positionType="Float" mode="Transparent" x="265" y="28" width="152" height="15"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font isBold="true" isItalic="false" isUnderline="false" pdfFontName="Helvetica-Bold" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{txtkbbis}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="e391a80b-1f21-4182-966c-e1893fa61d6c" positionType="Float" mode="Transparent" x="418" y="28" width="102" height="15"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{kbbis}]]></textFieldExpression>
+					</textField>
+				</elementGroup>
+				<elementGroup>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="aaab45ac-ff2f-4157-bae9-4cb21ca5496e" positionType="Float" mode="Transparent" x="530" y="28" width="153" height="15"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font isBold="true" isItalic="false" isUnderline="false" pdfFontName="Helvetica-Bold" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{txtkozzz}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="e1e7c2c7-c723-488e-82be-a179be7d5412" positionType="Float" mode="Transparent" x="683" y="28" width="32" height="15"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{kozzz}]]></textFieldExpression>
+					</textField>
+				</elementGroup>
+				<elementGroup>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="618f0491-ecc4-4131-818e-b6bfae9af9e4" positionType="Float" mode="Transparent" x="0" y="43" width="153" height="15"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font isBold="true" isItalic="false" isUnderline="false" pdfFontName="Helvetica-Bold" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{txtkumbes}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="aaadaa0a-bcb5-4774-8b38-f04d5dcdcbd8" positionType="Float" mode="Transparent" x="153" y="43" width="32" height="15"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{kumbes}]]></textFieldExpression>
+					</textField>
+				</elementGroup>
+				<elementGroup>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="ba300ba5-6940-4d28-932d-3fc2c4550854" positionType="Float" mode="Transparent" x="265" y="43" width="153" height="15"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font isBold="true" isItalic="false" isUnderline="false" pdfFontName="Helvetica-Bold" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{txtklief}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="ea16dc98-eb17-40b6-852a-9fa2a46e85c1" positionType="Float" mode="Transparent" x="456" y="43" width="64" height="15"/>
+						<box padding="0"/>
+						<textElement textAlignment="Right" verticalAlignment="Middle" markup="none">
+							<font isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{klief}]]></textFieldExpression>
+					</textField>
+				</elementGroup>
+				<elementGroup>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="a4d758ff-5380-403c-ab4f-6494e211ce7c" positionType="Float" mode="Transparent" x="530" y="43" width="152" height="15"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font isBold="true" isItalic="false" isUnderline="false" pdfFontName="Helvetica-Bold" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{txtklsuch}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="58403591-b8a9-4d59-a41d-d7a5dc999b58" positionType="Float" mode="Transparent" x="683" y="43" width="64" height="15"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{klsuch}]]></textFieldExpression>
+					</textField>
+				</elementGroup>
+				<elementGroup>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="88e84dcf-bca1-46de-911f-39b7703c9b23" positionType="Float" mode="Transparent" x="0" y="58" width="120" height="15"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font isBold="true" isItalic="false" isUnderline="false" pdfFontName="Helvetica-Bold" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{txtklname}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="b17c789c-d867-4334-a71d-a50a83b71d0d" positionType="Float" mode="Transparent" x="153" y="58" width="102" height="15"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{klname}]]></textFieldExpression>
+					</textField>
+				</elementGroup>
+			</band>
+		</groupHeader>
+		<groupFooter>
+			<band/>
+		</groupFooter>
+	</group>
+	<group name="TableTitle" isReprintHeaderOnEachPage="true">
+		<groupHeader>
+			<band height="48">
+				<elementGroup>
+					<rectangle>
+						<reportElement uuid="bbfed308-5508-4629-9579-2022a59ed393" positionType="Float" mode="Opaque" x="0" y="0" width="781" height="48" forecolor="#000000" backcolor="#FFFFFF"/>
+						<graphicElement>
+							<pen lineWidth="0.5"/>
+						</graphicElement>
+					</rectangle>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="7b0373bd-6256-4954-ac94-333a78a85a6c" positionType="Float" mode="Transparent" x="2" y="0" width="75" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Right" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="true" isItalic="false" isUnderline="false" pdfFontName="Helvetica-Bold" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{txttanum}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="4121295c-0e70-46e1-b8ab-1c8d0e6ab010" positionType="Float" mode="Transparent" x="82" y="0" width="150" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="true" isItalic="false" isUnderline="false" pdfFontName="Helvetica-Bold" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{txttasuch}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="ca01c369-b84d-41b0-9825-f409a777db36" positionType="Float" mode="Transparent" x="237" y="0" width="170" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="true" isItalic="false" isUnderline="false" pdfFontName="Helvetica-Bold" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{txttaname}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="e2d4a705-23a7-4ad0-80a1-e095551eb056" positionType="Float" mode="Transparent" x="412" y="0" width="190" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="true" isItalic="false" isUnderline="false" pdfFontName="Helvetica-Bold" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{txttvbez}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="4bca23b7-bf67-4783-aefc-4410b9f8930f" positionType="Float" mode="Transparent" x="2" y="12" width="190" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="true" isItalic="false" isUnderline="false" pdfFontName="Helvetica-Bold" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{txttebez}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="8577a74f-f747-4d24-b99e-a5d8b65ab6a7" positionType="Float" mode="Transparent" x="197" y="12" width="30" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="true" isItalic="false" isUnderline="false" pdfFontName="Helvetica-Bold" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{txttle}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="21f62215-b96d-49f0-b055-338f1f750e33" positionType="Float" mode="Transparent" x="232" y="12" width="55" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Right" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="true" isItalic="false" isUnderline="false" pdfFontName="Helvetica-Bold" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{txttdbest}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="6fb14609-2527-4d55-bcec-cc3035b9aead" positionType="Float" mode="Transparent" x="292" y="12" width="110" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="true" isItalic="false" isUnderline="false" pdfFontName="Helvetica-Bold" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{txttdispoa}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="7ef19327-7510-4393-be25-849c7a89aa12" positionType="Float" mode="Transparent" x="407" y="12" width="80" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="true" isItalic="false" isUnderline="false" pdfFontName="Helvetica-Bold" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{txttbsart}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="3c98b50c-aae5-4fe9-a585-260240f36aab" positionType="Float" mode="Transparent" x="492" y="12" width="75" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="true" isItalic="false" isUnderline="false" pdfFontName="Helvetica-Bold" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{txttearta}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="f385989a-dec7-4a11-9be4-e58cf6723957" positionType="Float" mode="Transparent" x="572" y="12" width="55" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Right" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="true" isItalic="false" isUnderline="false" pdfFontName="Helvetica-Bold" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{txttmindest}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="a51f70c9-6cbb-42ba-81d2-be761d8f63fd" positionType="Float" mode="Transparent" x="632" y="12" width="45" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Right" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="true" isItalic="false" isUnderline="false" pdfFontName="Helvetica-Bold" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{txttlosgr}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="6437d8a0-4eee-416f-bf2d-ee75774b404f" positionType="Float" mode="Transparent" x="682" y="12" width="15" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Right" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="true" isItalic="false" isUnderline="false" pdfFontName="Helvetica-Bold" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{txttlosbild}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="aef7488f-81b7-4274-b158-8c48314e7e45" positionType="Float" mode="Transparent" x="702" y="12" width="75" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="true" isItalic="false" isUnderline="false" pdfFontName="Helvetica-Bold" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{txttzuplatz}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="434e8424-65ff-4387-b5dd-b2db060171b8" positionType="Float" mode="Transparent" x="2" y="24" width="75" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="true" isItalic="false" isUnderline="false" pdfFontName="Helvetica-Bold" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{txttabplatz}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="98835d25-47ff-4ed7-8250-93394632b6d5" positionType="Float" mode="Transparent" x="82" y="24" width="50" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Right" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="true" isItalic="false" isUnderline="false" pdfFontName="Helvetica-Bold" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{txttfehe}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="2bbb0874-0580-4517-a7d7-1e2b04b701a3" positionType="Float" mode="Transparent" x="137" y="24" width="30" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="true" isItalic="false" isUnderline="false" pdfFontName="Helvetica-Bold" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{txttehe}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="a1de8a52-0e66-406a-84d3-848f62d87d5f" positionType="Float" mode="Transparent" x="172" y="24" width="50" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Right" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="true" isItalic="false" isUnderline="false" pdfFontName="Helvetica-Bold" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{txttfehle}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="df9b2681-33e9-4b6b-a5d5-9f4e042a24e3" positionType="Float" mode="Transparent" x="227" y="24" width="50" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Right" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="true" isItalic="false" isUnderline="false" pdfFontName="Helvetica-Bold" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{txttfepe}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="b4fbf759-c686-4703-a05f-7a27052b1ab0" positionType="Float" mode="Transparent" x="282" y="24" width="30" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="true" isItalic="false" isUnderline="false" pdfFontName="Helvetica-Bold" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{txttepe}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="bb80092b-8341-4e33-bb06-284f32941cb7" positionType="Float" mode="Transparent" x="317" y="24" width="50" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Right" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="true" isItalic="false" isUnderline="false" pdfFontName="Helvetica-Bold" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{txttfeple}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="294060f8-9d0f-409d-92cc-be967c678291" positionType="Float" mode="Transparent" x="372" y="24" width="40" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Right" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="true" isItalic="false" isUnderline="false" pdfFontName="Helvetica-Bold" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{txttlief}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="a05a32d2-6b35-43ca-8d0b-ffe8c23d75fc" positionType="Float" mode="Transparent" x="417" y="24" width="40" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="true" isItalic="false" isUnderline="false" pdfFontName="Helvetica-Bold" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{txttlsuch}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="6e1ea424-b71f-4831-a506-dc88226b9104" positionType="Float" mode="Transparent" x="462" y="24" width="15" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Right" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="true" isItalic="false" isUnderline="false" pdfFontName="Helvetica-Bold" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{txttefrist}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="c499a782-9642-41b4-8e8e-4d65e0aa9985" positionType="Float" mode="Transparent" x="482" y="24" width="20" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Right" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="true" isItalic="false" isUnderline="false" pdfFontName="Helvetica-Bold" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{txttvorlauf}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="8d394776-dfc8-4bb5-ae48-03e515fe5b91" positionType="Float" mode="Transparent" x="507" y="24" width="70" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="true" isItalic="false" isUnderline="false" pdfFontName="Helvetica-Bold" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{txttbstnr}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="5a06d76d-0210-45fd-9267-681add71694f" positionType="Float" mode="Transparent" x="582" y="24" width="50" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Right" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="true" isItalic="false" isUnderline="false" pdfFontName="Helvetica-Bold" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{txttepr}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="c7293d85-e1cc-4a3d-9387-23c06bdeb6cc" positionType="Float" mode="Transparent" x="637" y="24" width="20" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="true" isItalic="false" isUnderline="false" pdfFontName="Helvetica-Bold" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{txtteland}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="a6876b7c-3bd0-42d1-b62f-1ea7ba6de90e" positionType="Float" mode="Transparent" x="662" y="24" width="40" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="true" isItalic="false" isUnderline="false" pdfFontName="Helvetica-Bold" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{txtteglt}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="9fdbd012-04a1-4f26-8722-39cc53591775" positionType="Float" mode="Transparent" x="2" y="36" width="115" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="true" isItalic="false" isUnderline="false" pdfFontName="Helvetica-Bold" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{txtteprg}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="39e22f33-d68c-42c1-85fe-bff44f32e28e" positionType="Float" mode="Transparent" x="122" y="36" width="115" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="true" isItalic="false" isUnderline="false" pdfFontName="Helvetica-Bold" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{txtterab}]]></textFieldExpression>
+					</textField>
+				</elementGroup>
+			</band>
+		</groupHeader>
+	</group>
+	<group name="EvenGroup">
+		<groupExpression><![CDATA[$V{REPORT_COUNT}]]></groupExpression>
+		<groupHeader>
+			<band height="48">
+				<printWhenExpression><![CDATA[$V{REPORT_COUNT}.intValue() % 2 == 1 ? Boolean.TRUE : Boolean.FALSE]]></printWhenExpression>
+				<elementGroup>
+					<rectangle>
+						<reportElement uuid="6987beb0-4b35-406d-af97-c05e012235f5" positionType="Float" mode="Opaque" x="0" y="0" width="781" height="48" forecolor="#000000" backcolor="#FFFFFF"/>
+						<graphicElement>
+							<pen lineWidth="0.5"/>
+						</graphicElement>
+					</rectangle>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="b824ddc1-f284-4211-bbea-540ecfd26494" positionType="Float" mode="Transparent" x="2" y="0" width="75" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Right" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{tanum}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="dfc45c46-a281-4eab-b7c9-6ee649a2e516" positionType="Float" mode="Transparent" x="82" y="0" width="150" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{tasuch}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="d16b0c86-039a-4883-9650-d7dbdaec6ec5" positionType="Float" mode="Transparent" x="237" y="0" width="170" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{taname}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="8ec767ea-341f-4c8d-b79c-03f5c55ddab9" positionType="Float" mode="Transparent" x="412" y="0" width="190" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{tvbez}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="e6ef7fdb-afc8-4e1f-aa3c-7be176032dfb" positionType="Float" mode="Transparent" x="2" y="12" width="190" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{tebez}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="10324e19-ebf9-4915-9908-cae29220f2d7" positionType="Float" mode="Transparent" x="197" y="12" width="30" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{tle}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="ec75645e-1d51-4f29-be90-75f1b3589482" positionType="Float" mode="Transparent" x="232" y="12" width="55" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Right" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{tdbest}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="006a56eb-8914-4a03-bdf9-23620b9393e9" positionType="Float" mode="Transparent" x="292" y="12" width="110" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{tdispoa}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="f3f313c5-6d3e-4d6e-9253-0fa9f3710a9b" positionType="Float" mode="Transparent" x="407" y="12" width="80" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{tbsart}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="40d95009-0df4-42da-b0e2-7bf91d992436" positionType="Float" mode="Transparent" x="492" y="12" width="75" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{tearta}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="803206d1-d50f-410d-9493-7371db73e866" positionType="Float" mode="Transparent" x="572" y="12" width="55" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Right" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{tmindest}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="9546cc6f-6b99-4438-b45e-dfc5943dd34c" positionType="Float" mode="Transparent" x="632" y="12" width="45" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Right" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{tlosgr}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="29def1d5-0930-4b09-ad3b-41579cfbdf20" positionType="Float" mode="Transparent" x="682" y="12" width="15" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Right" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{tlosbild}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="fb69543e-c45e-4a26-99c9-8fac65964095" positionType="Float" mode="Transparent" x="702" y="12" width="75" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{tzuplatz}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="9e9d8037-9a5c-48ec-9648-7f0f62549413" positionType="Float" mode="Transparent" x="2" y="24" width="75" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{tabplatz}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="b77bd49d-3174-4815-803c-3b707a1bf624" positionType="Float" mode="Transparent" x="82" y="24" width="50" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Right" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{tfehe}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="17da09e3-f3b3-4dc8-bc81-129dbabda8c5" positionType="Float" mode="Transparent" x="137" y="24" width="30" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{tehe}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="6128fec3-9736-48f0-9738-c9118401a57f" positionType="Float" mode="Transparent" x="172" y="24" width="50" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Right" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{tfehle}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="c1fc5ce5-bf3b-4bb2-97bc-6c595a6d02c4" positionType="Float" mode="Transparent" x="227" y="24" width="50" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Right" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{tfepe}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="44db45b9-618d-4a6f-9780-5f9de9113ccf" positionType="Float" mode="Transparent" x="282" y="24" width="30" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{tepe}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="61b0d02f-4ce3-4f6c-a637-4d0f99c26d8e" positionType="Float" mode="Transparent" x="317" y="24" width="50" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Right" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{tfeple}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="26a2c7e5-a29c-469c-ae22-c5f41b9e1c19" positionType="Float" mode="Transparent" x="372" y="24" width="40" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Right" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{tlief}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="aaf82618-10a9-4e21-ab2b-ede7bde3db31" positionType="Float" mode="Transparent" x="417" y="24" width="40" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{tlsuch}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="f0919447-7226-4bd9-a393-bd85b6886cfd" positionType="Float" mode="Transparent" x="462" y="24" width="15" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Right" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{tefrist}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="73de2376-c128-4a7a-9ff2-890850ce416f" positionType="Float" mode="Transparent" x="482" y="24" width="20" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Right" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{tvorlauf}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="1d8b1e89-599c-4f88-8287-1b2b0808b6ec" positionType="Float" mode="Transparent" x="507" y="24" width="70" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{tbstnr}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="2de2aecb-9b3f-4981-8d9c-5c987c0f3b33" positionType="Float" mode="Transparent" x="582" y="24" width="50" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Right" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{tepr}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="c835962e-0f67-41dd-a001-82feb926dfa0" positionType="Float" mode="Transparent" x="637" y="24" width="20" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{teland}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="014c382f-0be1-44e9-aaad-503eec405a1e" positionType="Float" mode="Transparent" x="662" y="24" width="40" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{teglt}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="dd78c7c9-2ea6-421e-bf5f-bf082c77f6ee" positionType="Float" mode="Transparent" x="2" y="36" width="115" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{teprg}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="f5816ebc-1dfc-4c9b-a7ff-ee9e5d26215d" positionType="Float" mode="Transparent" x="122" y="36" width="115" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{terab}]]></textFieldExpression>
+					</textField>
+				</elementGroup>
+			</band>
+		</groupHeader>
+	</group>
+	<group name="OddGroup">
+		<groupExpression><![CDATA[$V{REPORT_COUNT}]]></groupExpression>
+		<groupHeader>
+			<band height="48">
+				<printWhenExpression><![CDATA[$V{REPORT_COUNT}.intValue() % 2 == 0 ? Boolean.TRUE : Boolean.FALSE]]></printWhenExpression>
+				<elementGroup>
+					<rectangle>
+						<reportElement uuid="5505ba2c-2be1-49e3-8dd2-955b62f4da9e" positionType="Float" mode="Opaque" x="0" y="0" width="781" height="48" forecolor="#000000" backcolor="#CCCCCC"/>
+						<graphicElement>
+							<pen lineWidth="0.5"/>
+						</graphicElement>
+					</rectangle>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="7b245ff3-16fa-45b9-9c8b-92b928367dc5" positionType="Float" mode="Transparent" x="2" y="0" width="75" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Right" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{tanum}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="aaae412e-af76-4bf0-86a2-a879ab565235" positionType="Float" mode="Transparent" x="82" y="0" width="150" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{tasuch}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="c304638b-9f58-4088-be83-6b3e6e48be1e" positionType="Float" mode="Transparent" x="237" y="0" width="170" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{taname}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="7e778d0b-8e4c-4cc9-8583-a34fa80f764c" positionType="Float" mode="Transparent" x="412" y="0" width="190" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{tvbez}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="b37e10b2-94f2-49c2-a1fa-8d4c278ba209" positionType="Float" mode="Transparent" x="2" y="12" width="190" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{tebez}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="1492cdcb-cc7e-4ab6-947c-dba472138d00" positionType="Float" mode="Transparent" x="197" y="12" width="30" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{tle}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="1b88c480-da6c-4e28-8c4b-07c2741fdf22" positionType="Float" mode="Transparent" x="232" y="12" width="55" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Right" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{tdbest}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="e937cd62-e7c1-443f-aadd-61f5b5be3bd2" positionType="Float" mode="Transparent" x="292" y="12" width="110" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{tdispoa}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="01f13648-b101-49c2-a9e0-29affa362670" positionType="Float" mode="Transparent" x="407" y="12" width="80" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{tbsart}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="39c5f399-2d69-4fb3-bb3b-c04bd8a19ccc" positionType="Float" mode="Transparent" x="492" y="12" width="75" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{tearta}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="81a9c23b-a968-45d2-8ccd-7d72eb2e81a7" positionType="Float" mode="Transparent" x="572" y="12" width="55" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Right" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{tmindest}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="63be8b44-d42f-4cf9-b474-8470fd684d81" positionType="Float" mode="Transparent" x="632" y="12" width="45" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Right" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{tlosgr}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="a0adbf1f-65e9-4f6e-973b-e4da726d90d2" positionType="Float" mode="Transparent" x="682" y="12" width="15" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Right" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{tlosbild}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="b48f8c92-ec0c-4528-bad3-1339cc94249b" positionType="Float" mode="Transparent" x="702" y="12" width="75" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{tzuplatz}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="a9df55e6-2dbd-466a-8e12-b4204bcd2705" positionType="Float" mode="Transparent" x="2" y="24" width="75" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{tabplatz}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="c3881ce4-0ce0-452f-be89-242613a2390e" positionType="Float" mode="Transparent" x="82" y="24" width="50" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Right" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{tfehe}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="143f2662-8c27-4e59-97f3-b62027267d01" positionType="Float" mode="Transparent" x="137" y="24" width="30" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{tehe}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="e035ad93-a8f0-4095-96b3-0096ea90da55" positionType="Float" mode="Transparent" x="172" y="24" width="50" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Right" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{tfehle}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="be560c1c-4acf-4aae-9fa2-5e8818208738" positionType="Float" mode="Transparent" x="227" y="24" width="50" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Right" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{tfepe}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="398d76e6-28ac-402d-ae1b-028966bfb289" positionType="Float" mode="Transparent" x="282" y="24" width="30" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{tepe}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="a8c1831c-0c7f-4bc4-90b3-fadc904713c1" positionType="Float" mode="Transparent" x="317" y="24" width="50" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Right" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{tfeple}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="ba94e92e-5885-4aea-8cf6-f6ec522c4d2f" positionType="Float" mode="Transparent" x="372" y="24" width="40" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Right" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{tlief}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="3e11552d-19aa-4daa-a127-30d30f9cb41d" positionType="Float" mode="Transparent" x="417" y="24" width="40" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{tlsuch}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="b99331a8-9392-4cc0-97bb-44770a125293" positionType="Float" mode="Transparent" x="462" y="24" width="15" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Right" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{tefrist}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="eb7e9c75-1de8-48a5-a741-afa0ed44ca32" positionType="Float" mode="Transparent" x="482" y="24" width="20" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Right" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{tvorlauf}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="a884e065-d793-46d7-a9cf-d1cd50cccd1a" positionType="Float" mode="Transparent" x="507" y="24" width="70" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{tbstnr}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="f64e1c78-e724-465a-a3a2-b914771d573b" positionType="Float" mode="Transparent" x="582" y="24" width="50" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Right" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{tepr}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="7a96633f-48a1-46a2-8319-62c65abfced4" positionType="Float" mode="Transparent" x="637" y="24" width="20" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{teland}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="7fddd329-f6f6-4a31-acfc-e7f77f8a9e68" positionType="Float" mode="Transparent" x="662" y="24" width="40" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{teglt}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="d49738fc-f2b8-4a82-8472-35d60f63590b" positionType="Float" mode="Transparent" x="2" y="36" width="115" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{teprg}]]></textFieldExpression>
+					</textField>
+					<textField isBlankWhenNull="true">
+						<reportElement uuid="0adda8fe-3da5-4bc9-9764-f3b5f3a012fc" positionType="Float" mode="Transparent" x="122" y="36" width="115" height="12" forecolor="#000000"/>
+						<box padding="0"/>
+						<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+							<font size="7" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+						</textElement>
+						<textFieldExpression><![CDATA[$F{terab}]]></textFieldExpression>
+					</textField>
+				</elementGroup>
+			</band>
+		</groupHeader>
+	</group>
+	<title>
+		<band height="45">
+			<elementGroup>
+				<rectangle>
+					<reportElement uuid="f43f6a7c-e3d1-499f-9356-77cdff95b7bf" mode="Opaque" x="0" y="0" width="785" height="45" forecolor="#FFFFFF" backcolor="#FFFFFF"/>
+					<graphicElement>
+						<pen lineWidth="0.5"/>
+					</graphicElement>
+				</rectangle>
+				<textField isBlankWhenNull="true">
+					<reportElement uuid="119b9acc-488d-4903-9297-478ae995019e" mode="Transparent" x="120" y="0" width="545" height="19" forecolor="#000000"/>
+					<box padding="0"/>
+					<textElement textAlignment="Center" verticalAlignment="Middle" markup="none">
+						<font size="14" isBold="true" isItalic="false" isUnderline="true" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{name}]]></textFieldExpression>
+				</textField>
+				<textField isBlankWhenNull="true">
+					<reportElement uuid="3b5c656f-28d7-4b81-9c8e-19b84fd37958" mode="Transparent" x="665" y="0" width="120" height="15" forecolor="#000000"/>
+					<box padding="0"/>
+					<textElement textAlignment="Right" verticalAlignment="Middle" markup="none">
+						<font size="10" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{date}]]></textFieldExpression>
+				</textField>
+				<textField isBlankWhenNull="true">
+					<reportElement uuid="bae6e92f-e6f9-4568-9672-5819f284a879" mode="Transparent" x="721" y="15" width="64" height="15" forecolor="#000000"/>
+					<box padding="0"/>
+					<textElement textAlignment="Right" verticalAlignment="Middle" markup="none">
+						<font size="10" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{time}]]></textFieldExpression>
+				</textField>
+				<textField isBlankWhenNull="true">
+					<reportElement uuid="704221cd-a815-48fe-acbd-6bd100a3bfc6" mode="Transparent" x="0" y="0" width="120" height="15" forecolor="#000000"/>
+					<box padding="0"/>
+					<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+						<font size="10" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{mandant}]]></textFieldExpression>
+				</textField>
+				<textField isBlankWhenNull="true">
+					<reportElement uuid="eff39056-d69a-4d71-b7f5-3b272bb073c4" mode="Transparent" x="0" y="15" width="80" height="15" forecolor="#000000"/>
+					<box padding="0"/>
+					<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+						<font size="10" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{user}]]></textFieldExpression>
+				</textField>
+				<textField isBlankWhenNull="true">
+					<reportElement uuid="b11bc521-0950-4364-9c38-ad31f26493b5" mode="Transparent" x="0" y="30" width="32" height="15" forecolor="#000000"/>
+					<box padding="0"/>
+					<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+						<font size="10" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{arb}]]></textFieldExpression>
+				</textField>
+				<textField isBlankWhenNull="true">
+					<reportElement uuid="23a9c532-6433-447f-9b6a-165055491206" mode="Transparent" x="32" y="30" width="88" height="15" forecolor="#000000"/>
+					<box padding="0"/>
+					<textElement textAlignment="Left" verticalAlignment="Middle" markup="none">
+						<font size="10" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{such65}]]></textFieldExpression>
+				</textField>
+			</elementGroup>
+		</band>
+	</title>
+	<pageFooter>
+		<band height="15">
+			<elementGroup>
+				<rectangle>
+					<reportElement uuid="9101bdd9-e30a-40a0-8317-6c9845ab29f6" positionType="Float" mode="Opaque" x="0" y="0" width="80" height="15" forecolor="#FFFFFF" backcolor="#FFFFFF"/>
+					<graphicElement>
+						<pen lineWidth="0.5"/>
+					</graphicElement>
+				</rectangle>
+				<textField isBlankWhenNull="true">
+					<reportElement uuid="b0a4a246-58b7-4bd6-aa4f-3531061e2194" mode="Transparent" x="0" y="0" width="30" height="15"/>
+					<box padding="0"/>
+					<textElement textAlignment="Left" verticalAlignment="Top" markup="none">
+						<font size="10" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{page}]]></textFieldExpression>
+				</textField>
+				<textField isBlankWhenNull="true">
+					<reportElement uuid="91289d5e-343c-4886-9f4f-bc8abf986106" mode="Transparent" x="30" y="0" width="28" height="15"/>
+					<box padding="0"/>
+					<textElement textAlignment="Right" verticalAlignment="Top" markup="styled">
+						<font size="10" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+					</textElement>
+					<textFieldExpression><![CDATA[String.valueOf($V{PAGE_NUMBER})+" /"]]></textFieldExpression>
+				</textField>
+				<textField evaluationTime="Report" isBlankWhenNull="true">
+					<reportElement uuid="b566089d-82ae-4479-95c8-fd263590bc7c" mode="Transparent" x="58" y="0" width="22" height="15"/>
+					<box padding="0"/>
+					<textElement textAlignment="Left" verticalAlignment="Top" markup="styled">
+						<font size="10" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+					</textElement>
+					<textFieldExpression><![CDATA[" "+String.valueOf($V{PAGE_NUMBER})]]></textFieldExpression>
+				</textField>
+			</elementGroup>
+		</band>
+	</pageFooter>
+	<lastPageFooter>
+		<band height="15">
+			<elementGroup>
+				<rectangle>
+					<reportElement uuid="f79ab67b-df35-4d27-91b4-e953c07ff256" positionType="Float" mode="Opaque" x="0" y="0" width="80" height="15" forecolor="#FFFFFF" backcolor="#FFFFFF"/>
+					<graphicElement>
+						<pen lineWidth="0.5"/>
+					</graphicElement>
+				</rectangle>
+				<textField isBlankWhenNull="true">
+					<reportElement uuid="a6ed808f-d818-4fb7-ac04-b9061d1e5f4e" mode="Transparent" x="0" y="0" width="30" height="15"/>
+					<box padding="0"/>
+					<textElement textAlignment="Left" verticalAlignment="Top" markup="none">
+						<font size="10" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{page}]]></textFieldExpression>
+				</textField>
+				<textField isBlankWhenNull="true">
+					<reportElement uuid="6ca4b7d6-4d91-4b1b-b73f-96307a0e577b" mode="Transparent" x="30" y="0" width="28" height="15"/>
+					<box padding="0"/>
+					<textElement textAlignment="Right" verticalAlignment="Top" markup="styled">
+						<font size="10" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+					</textElement>
+					<textFieldExpression><![CDATA[String.valueOf($V{PAGE_NUMBER})+" /"]]></textFieldExpression>
+				</textField>
+				<textField evaluationTime="Report" isBlankWhenNull="true">
+					<reportElement uuid="674b35ea-f3f6-4028-b070-07e3c1ac77bf" mode="Transparent" x="58" y="0" width="22" height="15"/>
+					<box padding="0"/>
+					<textElement textAlignment="Left" verticalAlignment="Top" markup="styled">
+						<font size="10" isBold="false" isItalic="false" isUnderline="false" pdfFontName="Helvetica" pdfEncoding="Cp1252" isPdfEmbedded="true"/>
+					</textElement>
+					<textFieldExpression><![CDATA[" "+String.valueOf($V{PAGE_NUMBER})]]></textFieldExpression>
+				</textField>
+			</elementGroup>
+		</band>
+	</lastPageFooter>
+</jasperReport>
