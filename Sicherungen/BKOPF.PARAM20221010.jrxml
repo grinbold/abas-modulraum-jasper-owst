@@ -1,0 +1,1669 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with Jaspersoft Studio version 6.1.0.final using JasperReports Library version 6.1.0  -->
+<!-- 2022-09-28T11:50:15 -->
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="BKOPF.PARAM" pageWidth="595" pageHeight="841" columnWidth="505" leftMargin="68" rightMargin="22" topMargin="14" bottomMargin="22" uuid="0b41964b-aba6-40d0-b2b7-9cdc8bd870bd">
+	<property name="ireport.scriptlethandling" value="0"/>
+	<property name="ireport.encoding" value="UTF-8"/>
+	<import value="net.sf.jasperreports.engine.*"/>
+	<import value="java.util.*"/>
+	<import value="net.sf.jasperreports.engine.data.*"/>
+	<parameter name="LAYOUT_TABLE" class="java.lang.String" isForPrompting="false"/>
+	<parameter name="ABAS_DATASOURCE" class="java.lang.String" isForPrompting="false"/>
+	<parameter name="pbriefpapier" class="java.lang.Boolean"/>
+	<parameter name="pkopie" class="java.lang.String" isForPrompting="false"/>
+	<field name="datasource" class="java.lang.String"/>
+	<field name="txtvertr" class="java.lang.String"/>
+	<field name="beemail" class="java.lang.String">
+		<fieldDescription><![CDATA[html]]></fieldDescription>
+	</field>
+	<field name="fuss15" class="java.lang.String"/>
+	<field name="ustid" class="java.lang.String">
+		<fieldDescription><![CDATA[html]]></fieldDescription>
+	</field>
+	<field name="unterschrift" class="java.lang.String">
+		<fieldDescription><![CDATA[html]]></fieldDescription>
+	</field>
+	<field name="txtuzeich" class="java.lang.String"/>
+	<field name="vertr" class="java.lang.String"/>
+	<field name="vorstand1" class="java.lang.String"/>
+	<field name="firmaemail" class="java.lang.String"/>
+	<field name="steunr" class="java.lang.String">
+		<fieldDescription><![CDATA[html]]></fieldDescription>
+	</field>
+	<field name="firmaans" class="java.lang.String"/>
+	<field name="textkl" class="java.lang.String">
+		<fieldDescription><![CDATA[html]]></fieldDescription>
+	</field>
+	<field name="page" class="java.lang.String"/>
+	<field name="fuss14" class="java.lang.String"/>
+	<field name="mfg2" class="java.lang.String">
+		<fieldDescription><![CDATA[html]]></fieldDescription>
+	</field>
+	<field name="ueber" class="java.lang.String">
+		<fieldDescription><![CDATA[html]]></fieldDescription>
+	</field>
+	<field name="vorstand2" class="java.lang.String"/>
+	<field name="betr" class="java.lang.String">
+		<fieldDescription><![CDATA[html]]></fieldDescription>
+	</field>
+	<field name="firmafax" class="java.lang.String"/>
+	<field name="firmaort" class="java.lang.String"/>
+	<field name="firmastr" class="java.lang.String"/>
+	<field name="ekvk" class="java.lang.String"/>
+	<field name="mfg1" class="java.lang.String">
+		<fieldDescription><![CDATA[html]]></fieldDescription>
+	</field>
+	<field name="txtkustid" class="java.lang.String"/>
+	<field name="versandansch" class="java.lang.String">
+		<fieldDescription><![CDATA[html]]></fieldDescription>
+	</field>
+	<field name="txtvom" class="java.lang.String"/>
+	<field name="vorstand3" class="java.lang.String"/>
+	<field name="txtbeemail" class="java.lang.String"/>
+	<field name="frbez" class="java.lang.String">
+		<fieldDescription><![CDATA[html]]></fieldDescription>
+	</field>
+	<field name="txtfrzeich" class="java.lang.String"/>
+	<field name="txtnum" class="java.lang.String"/>
+	<field name="txtustid" class="java.lang.String"/>
+	<field name="firmaxyz" class="java.lang.String"/>
+	<field name="vom" class="java.lang.String"/>
+	<field name="mfg3" class="java.lang.String">
+		<fieldDescription><![CDATA[html]]></fieldDescription>
+	</field>
+	<field name="navom" class="java.lang.String">
+		<fieldDescription><![CDATA[html]]></fieldDescription>
+	</field>
+	<field name="logo" class="java.lang.String"/>
+	<field name="vorsitz2" class="java.lang.String"/>
+	<field name="mfg4" class="java.lang.String">
+		<fieldDescription><![CDATA[html]]></fieldDescription>
+	</field>
+	<field name="betel" class="java.lang.String">
+		<fieldDescription><![CDATA[html]]></fieldDescription>
+	</field>
+	<field name="firmaurlt" class="java.lang.String"/>
+	<field name="mfg5" class="java.lang.String">
+		<fieldDescription><![CDATA[html]]></fieldDescription>
+	</field>
+	<field name="kustid" class="java.lang.String">
+		<fieldDescription><![CDATA[html]]></fieldDescription>
+	</field>
+	<field name="txtfirmenans" class="java.lang.String"/>
+	<field name="kuli" class="java.lang.String">
+		<fieldDescription><![CDATA[html]]></fieldDescription>
+	</field>
+	<field name="txtbefax" class="java.lang.String"/>
+	<field name="txtbetr" class="java.lang.String"/>
+	<field name="txtsteunr" class="java.lang.String"/>
+	<field name="befax" class="java.lang.String">
+		<fieldDescription><![CDATA[html]]></fieldDescription>
+	</field>
+	<field name="firmatele" class="java.lang.String"/>
+	<field name="vorsitz1" class="java.lang.String"/>
+	<field name="frzeich" class="java.lang.String">
+		<fieldDescription><![CDATA[html]]></fieldDescription>
+	</field>
+	<field name="txtnavom" class="java.lang.String"/>
+	<field name="str" class="java.lang.String"/>
+	<field name="num" class="java.lang.String"/>
+	<field name="txtbetel" class="java.lang.String"/>
+	<field name="uzeich" class="java.lang.String">
+		<fieldDescription><![CDATA[html]]></fieldDescription>
+	</field>
+	<field name="anlagen" class="java.lang.String">
+		<fieldDescription><![CDATA[html]]></fieldDescription>
+	</field>
+	<field name="txtanlagen" class="java.lang.String"/>
+	<field name="ebeleg" class="java.lang.String">
+		<fieldDescription><![CDATA[html]]></fieldDescription>
+	</field>
+	<field name="vtyp" class="java.lang.String"/>
+	<field name="txttvon" class="java.lang.String"/>
+	<field name="txtortdatum" class="java.lang.String"/>
+	<field name="txtunterfirma" class="java.lang.String"/>
+	<field name="raw_udruck" class="java.lang.String"/>
+	<field name="txtkufrbez" class="java.lang.String"/>
+	<field name="txtlieffrbez" class="java.lang.String"/>
+	<field name="rechansch" class="java.lang.String">
+		<fieldDescription><![CDATA[html]]></fieldDescription>
+	</field>
+	<field name="barcode" class="java.lang.String"/>
+	<field name="barcodedrucken" class="java.lang.Boolean"/>
+	<field name="konto1" class="java.lang.String"/>
+	<field name="konto2" class="java.lang.String"/>
+	<field name="konto3" class="java.lang.String"/>
+	<field name="konto4" class="java.lang.String"/>
+	<field name="konto5" class="java.lang.String"/>
+	<field name="ans2" class="java.lang.String"/>
+	<field name="ybankbez1" class="java.lang.String"/>
+	<field name="ybankbez2" class="java.lang.String"/>
+	<field name="ybankbez3" class="java.lang.String"/>
+	<field name="ybankbez4" class="java.lang.String"/>
+	<field name="ybankbez5" class="java.lang.String"/>
+	<field name="blz1" class="java.lang.String"/>
+	<field name="blz2" class="java.lang.String"/>
+	<field name="blz3" class="java.lang.String"/>
+	<field name="blz4" class="java.lang.String"/>
+	<field name="blz5" class="java.lang.String"/>
+	<field name="bic1" class="java.lang.String"/>
+	<field name="bic2" class="java.lang.String"/>
+	<field name="bic3" class="java.lang.String"/>
+	<field name="bic4" class="java.lang.String"/>
+	<field name="bic5" class="java.lang.String"/>
+	<field name="iban1" class="java.lang.String"/>
+	<field name="iban2" class="java.lang.String"/>
+	<field name="iban3" class="java.lang.String"/>
+	<field name="iban4" class="java.lang.String"/>
+	<field name="iban5" class="java.lang.String"/>
+	<field name="vorstand4" class="java.lang.String"/>
+	<field name="vorstand5" class="java.lang.String"/>
+	<field name="CopyOf_CopyOf_ans2_6_15" class="java.lang.String"/>
+	<field name="CopyOf_CopyOf_ans2_6_16" class="java.lang.String"/>
+	<field name="CopyOf_CopyOf_ans2_6_17" class="java.lang.String"/>
+	<field name="bsftextbenart" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="txtbsftextbenart" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<variable name="istgedruckt1" class="java.lang.Boolean" calculation="System"/>
+	<variable name="istgedruckt2" class="java.lang.Boolean" calculation="System"/>
+	<variable name="masterNewPage" class="java.lang.Integer" resetType="Page" calculation="Count">
+		<variableExpression><![CDATA[($V{PAGE_NUMBER})]]></variableExpression>
+		<initialValueExpression><![CDATA[new Integer(0)]]></initialValueExpression>
+	</variable>
+	<group name="Logo">
+		<groupExpression><![CDATA[null]]></groupExpression>
+		<groupHeader>
+			<band height="68" splitType="Stretch">
+				<image scaleImage="RetainShape" hAlign="Right" vAlign="Top" isUsingCache="true">
+					<reportElement key="image-1" mode="Transparent" x="357" y="2" width="148" height="58" forecolor="#000000" backcolor="#FFFFFF" uuid="95fa6870-d975-4e8b-811f-e9bbfc64af14">
+						<printWhenExpression><![CDATA[new Boolean(!$P{pbriefpapier} && !$F{logo}.isEmpty())]]></printWhenExpression>
+					</reportElement>
+					<box>
+						<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<bottomPen lineWidth="0.0" lineColor="#000000"/>
+						<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					</box>
+					<graphicElement fill="Solid">
+						<pen lineWidth="0.0" lineStyle="Solid"/>
+					</graphicElement>
+					<imageExpression><![CDATA["win/"+$F{logo}]]></imageExpression>
+				</image>
+				<image scaleImage="Clip">
+					<reportElement key="image-2" x="54" y="2" width="107" height="66" uuid="7fc010d8-0034-4de1-ad47-48ef0d5484da">
+						<printWhenExpression><![CDATA[new Boolean($F{barcodedrucken}.booleanValue() && !$F{barcode}.isEmpty() && $V{PAGE_NUMBER} == 1)]]></printWhenExpression>
+					</reportElement>
+					<imageExpression><![CDATA[de.abas.print.jasper.barcode.ABASBarcodeFactory.createInterleaved2of5(
+  $F{barcode},           /* Barcode-Daten */
+  true,                  /* Text anzeigen */
+  false,                 /* Prüfsumme */
+  de.abas.print.jasper.barcode.ABASBarcodeFactory.ROTATE_NORMAL
+  )]]></imageExpression>
+				</image>
+			</band>
+		</groupHeader>
+		<groupFooter>
+			<band splitType="Stretch"/>
+		</groupFooter>
+	</group>
+	<group name="Adresse">
+		<groupExpression><![CDATA[null]]></groupExpression>
+		<groupHeader>
+			<band height="187" splitType="Stretch">
+				<textField evaluationTime="Group" evaluationGroup="Adresse" pattern="" isBlankWhenNull="true">
+					<reportElement key="txtfirmenans" mode="Transparent" x="0" y="50" width="240" height="17" isRemoveLineWhenBlank="true" forecolor="#000002" backcolor="#FFFFFF" uuid="fc3a10a2-602a-4225-a78b-5a699222bb44">
+						<printWhenExpression><![CDATA[new Boolean(($F{str} == null) || !$F{str}.contains("INTERN"))]]></printWhenExpression>
+					</reportElement>
+					<box>
+						<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<bottomPen lineWidth="0.0" lineColor="#000000"/>
+						<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					</box>
+					<textElement textAlignment="Left" verticalAlignment="Top" rotation="None" markup="html">
+						<font fontName="Arial" size="7" isBold="false" isItalic="true" isUnderline="true" isStrikeThrough="false"/>
+						<paragraph lineSpacing="Single"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$V{istgedruckt1}.booleanValue() ? $F{txtfirmenans} : null]]></textFieldExpression>
+				</textField>
+				<subreport isUsingCache="true">
+					<reportElement key="subreport-1" mode="Transparent" x="0" y="68" width="240" height="72" forecolor="#000000" backcolor="#FFFFFF" uuid="5bc880a6-0bf4-46fc-ad59-e624ee998f2d"/>
+					<dataSourceExpression><![CDATA[((de.abas.erp.print.core.jasper.data.ABASXmlDataSource) $P{REPORT_DATA_SOURCE}).dataSource($F{datasource}, 0, "IBKOPFADRESSE")]]></dataSourceExpression>
+					<returnValue subreportVariable="istgedruckt" toVariable="istgedruckt1"/>
+					<subreportExpression><![CDATA["jasper/layoutstyles/st/ADRESSE.VAR.jasper"]]></subreportExpression>
+				</subreport>
+				<subreport isUsingCache="true">
+					<reportElement key="subreport-2" mode="Transparent" x="265" y="68" width="240" height="72" forecolor="#000000" backcolor="#FFFFFF" uuid="d45bf6cc-efd1-43f7-88f1-a2cfdd044aab">
+						<printWhenExpression><![CDATA[new Boolean(($F{ekvk}.equals("3") && (!$F{vtyp}.equals("4"))) || $F{ekvk}.equals("4") )]]></printWhenExpression>
+					</reportElement>
+					<dataSourceExpression><![CDATA[((de.abas.erp.print.core.jasper.data.ABASXmlDataSource) $P{REPORT_DATA_SOURCE}).dataSource($F{datasource}, 0, "IBKOPFADRESSE2")]]></dataSourceExpression>
+					<returnValue subreportVariable="istgedruckt" toVariable="istgedruckt2"/>
+					<subreportExpression><![CDATA["jasper/layoutstyles/st/ADRESSE.VAR.jasper"]]></subreportExpression>
+				</subreport>
+				<textField evaluationTime="Group" evaluationGroup="Adresse" pattern="" isBlankWhenNull="true">
+					<reportElement key="versandansch" mode="Transparent" x="265" y="50" width="240" height="17" isRemoveLineWhenBlank="true" forecolor="#000002" backcolor="#FFFFFF" uuid="03c55291-55d1-438d-ac84-28929734cbcc">
+						<printWhenExpression><![CDATA[new Boolean(($F{ekvk}.equals("3") && (!$F{vtyp}.equals("4"))) || ($F{ekvk}.equals("4") && !$F{ans2}.equals("")) )]]></printWhenExpression>
+					</reportElement>
+					<box>
+						<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<bottomPen lineWidth="0.0" lineColor="#000000"/>
+						<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					</box>
+					<textElement textAlignment="Left" verticalAlignment="Top" rotation="None" markup="html">
+						<font fontName="Arial" size="7" isBold="false" isItalic="true" isUnderline="true" isStrikeThrough="false"/>
+						<paragraph lineSpacing="Single"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$V{istgedruckt2}.booleanValue() ? $F{versandansch} : null]]></textFieldExpression>
+				</textField>
+				<subreport isUsingCache="true">
+					<reportElement key="subreport-3" mode="Transparent" x="265" y="68" width="240" height="72" forecolor="#000000" backcolor="#FFFFFF" uuid="15435799-ee64-4a61-9645-8992238997cd">
+						<printWhenExpression><![CDATA[new Boolean($F{ekvk}.equals("3") && $F{vtyp}.equals("4") && !$F{rechansch}.equals(""))]]></printWhenExpression>
+					</reportElement>
+					<dataSourceExpression><![CDATA[((de.abas.erp.print.core.jasper.data.ABASXmlDataSource) $P{REPORT_DATA_SOURCE}).dataSource($F{datasource}, 0, "IBKOPFADRESSE3")]]></dataSourceExpression>
+					<returnValue subreportVariable="istgedruckt" toVariable="istgedruckt2"/>
+					<subreportExpression><![CDATA["jasper/layoutstyles/st/ADRESSE.VAR.jasper"]]></subreportExpression>
+				</subreport>
+				<textField evaluationTime="Group" evaluationGroup="Adresse" pattern="" isBlankWhenNull="true">
+					<reportElement key="rechansch" mode="Transparent" x="265" y="50" width="240" height="17" isRemoveLineWhenBlank="true" forecolor="#000002" backcolor="#FFFFFF" uuid="04dfe6ca-5bf0-4fb1-8f57-318221e2f985">
+						<printWhenExpression><![CDATA[new Boolean($F{ekvk}.equals("3") && $F{vtyp}.equals("4") && !$F{rechansch}.equals(""))]]></printWhenExpression>
+					</reportElement>
+					<box>
+						<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<bottomPen lineWidth="0.0" lineColor="#000000"/>
+						<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					</box>
+					<textElement textAlignment="Left" verticalAlignment="Top" rotation="None" markup="html">
+						<font fontName="Arial" size="7" isBold="false" isItalic="true" isUnderline="true" isStrikeThrough="false"/>
+						<paragraph lineSpacing="Single"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$V{istgedruckt2}.booleanValue() ? $F{rechansch} : null]]></textFieldExpression>
+				</textField>
+			</band>
+		</groupHeader>
+		<groupFooter>
+			<band splitType="Stretch"/>
+		</groupFooter>
+	</group>
+	<group name="Korrespondenz">
+		<groupExpression><![CDATA[null]]></groupExpression>
+		<groupHeader>
+			<band height="129" splitType="Stretch">
+				<textField pattern="" isBlankWhenNull="true">
+					<reportElement key="ueber" mode="Transparent" x="0" y="0" width="300" height="25" isRemoveLineWhenBlank="true" forecolor="#000002" backcolor="#FFFFFF" uuid="ba0befad-a174-4586-82de-66922d79b13b"/>
+					<box>
+						<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<bottomPen lineWidth="0.0" lineColor="#000000"/>
+						<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					</box>
+					<textElement textAlignment="Left" verticalAlignment="Top" rotation="None" markup="html">
+						<font fontName="Arial" size="14" isBold="true" isItalic="false" isUnderline="false" isStrikeThrough="false"/>
+						<paragraph lineSpacing="Single"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{ueber}]]></textFieldExpression>
+				</textField>
+				<textField pattern="" isBlankWhenNull="true">
+					<reportElement key="txtnum" mode="Transparent" x="0" y="33" width="104" height="12" isRemoveLineWhenBlank="true" forecolor="#000000" backcolor="#FFFFFF" uuid="9b87197e-e201-43c7-85ce-d73c710211a5"/>
+					<box>
+						<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<bottomPen lineWidth="0.0" lineColor="#000000"/>
+						<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					</box>
+					<textElement textAlignment="Left" verticalAlignment="Top" rotation="None" markup="none">
+						<font fontName="Arial" size="9" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false"/>
+						<paragraph lineSpacing="Single"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{txtnum}]]></textFieldExpression>
+				</textField>
+				<textField pattern="" isBlankWhenNull="true">
+					<reportElement key="ebeleg" mode="Transparent" x="104" y="33" width="268" height="12" isRemoveLineWhenBlank="true" forecolor="#000000" backcolor="#FFFFFF" uuid="adf7f9c7-36c4-442a-be16-002a3d1c4ead"/>
+					<box>
+						<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<bottomPen lineWidth="0.0" lineColor="#000000"/>
+						<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					</box>
+					<textElement textAlignment="Left" verticalAlignment="Top" rotation="None" markup="none">
+						<font fontName="Arial" size="9" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false"/>
+						<paragraph lineSpacing="Single"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{ebeleg}]]></textFieldExpression>
+				</textField>
+				<textField pattern="" isBlankWhenNull="true">
+					<reportElement key="txtvom" mode="Transparent" x="0" y="45" width="104" height="12" isRemoveLineWhenBlank="true" forecolor="#000000" backcolor="#FFFFFF" uuid="24ab2b5a-03ff-4eaf-a5f7-5b1bc057356f"/>
+					<box>
+						<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<bottomPen lineWidth="0.0" lineColor="#000000"/>
+						<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					</box>
+					<textElement textAlignment="Left" verticalAlignment="Top" rotation="None" markup="none">
+						<font fontName="Arial" size="9" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false"/>
+						<paragraph lineSpacing="Single"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{txtvom}]]></textFieldExpression>
+				</textField>
+				<textField pattern="" isBlankWhenNull="true">
+					<reportElement key="vom" mode="Transparent" x="104" y="45" width="120" height="12" isRemoveLineWhenBlank="true" forecolor="#000000" backcolor="#FFFFFF" uuid="c733f047-c8e5-419d-a4cd-32da0048e22d"/>
+					<box>
+						<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<bottomPen lineWidth="0.0" lineColor="#000000"/>
+						<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					</box>
+					<textElement textAlignment="Left" verticalAlignment="Top" rotation="None" markup="none">
+						<font fontName="Arial" size="9" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false"/>
+						<paragraph lineSpacing="Single"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{vom}]]></textFieldExpression>
+				</textField>
+				<textField pattern="" isBlankWhenNull="true">
+					<reportElement key="textkl" mode="Transparent" x="0" y="57" width="104" height="12" isRemoveLineWhenBlank="true" forecolor="#000000" backcolor="#FFFFFF" uuid="3d16881a-4a2c-436f-b71f-8ee9ec381b4b"/>
+					<box>
+						<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<bottomPen lineWidth="0.0" lineColor="#000000"/>
+						<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					</box>
+					<textElement textAlignment="Left" verticalAlignment="Top" rotation="None" markup="html">
+						<font fontName="Arial" size="9" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false"/>
+						<paragraph lineSpacing="Single"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{textkl}]]></textFieldExpression>
+				</textField>
+				<textField pattern="" isBlankWhenNull="true">
+					<reportElement key="kuli" mode="Transparent" x="104" y="57" width="120" height="12" isRemoveLineWhenBlank="true" forecolor="#000000" backcolor="#FFFFFF" uuid="a86f3f61-e6df-4d15-82f0-f23d2fbdc8b5"/>
+					<box>
+						<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<bottomPen lineWidth="0.0" lineColor="#000000"/>
+						<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					</box>
+					<textElement textAlignment="Left" verticalAlignment="Top" rotation="None" markup="html">
+						<font fontName="Arial" size="9" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false"/>
+						<paragraph lineSpacing="Single"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{kuli}]]></textFieldExpression>
+				</textField>
+				<textField pattern="" isBlankWhenNull="true">
+					<reportElement key="txtfrzeich" mode="Transparent" x="224" y="69" width="105" height="12" isRemoveLineWhenBlank="true" forecolor="#000000" backcolor="#FFFFFF" uuid="15d1b803-74aa-4ce2-9ba3-528a25d5dfba"/>
+					<box>
+						<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<bottomPen lineWidth="0.0" lineColor="#000000"/>
+						<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					</box>
+					<textElement textAlignment="Left" verticalAlignment="Top" rotation="None" markup="none">
+						<font fontName="Arial" size="9" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false"/>
+						<paragraph lineSpacing="Single"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{txtfrzeich}]]></textFieldExpression>
+				</textField>
+				<textField pattern="" isBlankWhenNull="true">
+					<reportElement key="frzeich" mode="Transparent" x="329" y="69" width="176" height="12" isRemoveLineWhenBlank="true" forecolor="#000000" backcolor="#FFFFFF" uuid="36a83614-a563-46db-b745-f4f99b146d65"/>
+					<box>
+						<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<bottomPen lineWidth="0.0" lineColor="#000000"/>
+						<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					</box>
+					<textElement textAlignment="Left" verticalAlignment="Top" rotation="None" markup="html">
+						<font fontName="Arial" size="9" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false"/>
+						<paragraph lineSpacing="Single"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{frzeich}]]></textFieldExpression>
+				</textField>
+				<textField pattern="" isBlankWhenNull="true">
+					<reportElement key="txtnavom" mode="Transparent" x="224" y="81" width="105" height="12" isRemoveLineWhenBlank="true" forecolor="#000000" backcolor="#FFFFFF" uuid="f1f014b3-7d0f-4896-822b-ba1318f27b1d"/>
+					<box>
+						<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<bottomPen lineWidth="0.0" lineColor="#000000"/>
+						<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					</box>
+					<textElement textAlignment="Left" verticalAlignment="Top" rotation="None" markup="none">
+						<font fontName="Arial" size="9" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false"/>
+						<paragraph lineSpacing="Single"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{txtnavom}]]></textFieldExpression>
+				</textField>
+				<textField pattern="" isBlankWhenNull="true">
+					<reportElement key="navom" mode="Transparent" x="329" y="81" width="176" height="12" isRemoveLineWhenBlank="true" forecolor="#000000" backcolor="#FFFFFF" uuid="bcba54f8-ce18-4b3b-9094-7b7c91d3d6cb"/>
+					<box>
+						<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<bottomPen lineWidth="0.0" lineColor="#000000"/>
+						<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					</box>
+					<textElement textAlignment="Left" verticalAlignment="Top" rotation="None" markup="html">
+						<font fontName="Arial" size="9" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false"/>
+						<paragraph lineSpacing="Single"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{navom}]]></textFieldExpression>
+				</textField>
+				<textField pattern="" isBlankWhenNull="true">
+					<reportElement key="txtkustid" mode="Transparent" x="224" y="93" width="105" height="12" isRemoveLineWhenBlank="true" forecolor="#000000" backcolor="#FFFFFF" uuid="a100836c-01a1-4346-8cc2-a82d90448fdd"/>
+					<box>
+						<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<bottomPen lineWidth="0.0" lineColor="#000000"/>
+						<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					</box>
+					<textElement textAlignment="Left" verticalAlignment="Top" rotation="None" markup="none">
+						<font fontName="Arial" size="9" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false"/>
+						<paragraph lineSpacing="Single"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{txtkustid}]]></textFieldExpression>
+				</textField>
+				<textField pattern="" isBlankWhenNull="true">
+					<reportElement key="kustid" mode="Transparent" x="329" y="93" width="176" height="12" isRemoveLineWhenBlank="true" forecolor="#000000" backcolor="#FFFFFF" uuid="c6e390f4-cd0f-441c-ad7d-645bbed0bd9c"/>
+					<box>
+						<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<bottomPen lineWidth="0.0" lineColor="#000000"/>
+						<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					</box>
+					<textElement textAlignment="Left" verticalAlignment="Top" rotation="None" markup="html">
+						<font fontName="Arial" size="9" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false"/>
+						<paragraph lineSpacing="Single"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{kustid}]]></textFieldExpression>
+				</textField>
+				<textField pattern="" isBlankWhenNull="true">
+					<reportElement key="txtkufrbez" mode="Transparent" x="224" y="45" width="105" height="12" isRemoveLineWhenBlank="true" forecolor="#000000" backcolor="#FFFFFF" uuid="7c10d7eb-b625-42d3-8706-4b052d6e03c9">
+						<printWhenExpression><![CDATA[("4".equals($F{ekvk}) && !"".equals($F{frbez})) ? Boolean.TRUE :
+Boolean.FALSE]]></printWhenExpression>
+					</reportElement>
+					<box>
+						<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<bottomPen lineWidth="0.0" lineColor="#000000"/>
+						<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					</box>
+					<textElement textAlignment="Left" verticalAlignment="Top" rotation="None" markup="none">
+						<font fontName="Arial" size="9" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false"/>
+						<paragraph lineSpacing="Single"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{txtkufrbez}]]></textFieldExpression>
+				</textField>
+				<textField pattern="" isBlankWhenNull="true">
+					<reportElement key="frbez" mode="Transparent" x="329" y="45" width="176" height="12" isRemoveLineWhenBlank="true" forecolor="#000000" backcolor="#FFFFFF" uuid="6651854c-31bc-4399-8115-270d378a3f85"/>
+					<box>
+						<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<bottomPen lineWidth="0.0" lineColor="#000000"/>
+						<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					</box>
+					<textElement textAlignment="Left" verticalAlignment="Top" rotation="None" markup="html">
+						<font fontName="Arial" size="9" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false"/>
+						<paragraph lineSpacing="Single"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{frbez}]]></textFieldExpression>
+				</textField>
+				<textField pattern="" isBlankWhenNull="true">
+					<reportElement key="txtkuzeich" mode="Transparent" x="0" y="69" width="104" height="12" isRemoveLineWhenBlank="true" forecolor="#000000" backcolor="#FFFFFF" uuid="baed9a85-0296-4796-86c5-590b2bbe7159"/>
+					<box>
+						<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<bottomPen lineWidth="0.0" lineColor="#000000"/>
+						<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					</box>
+					<textElement textAlignment="Left" verticalAlignment="Top" rotation="None" markup="none">
+						<font fontName="Arial" size="9" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false"/>
+						<paragraph lineSpacing="Single"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{txtuzeich}]]></textFieldExpression>
+				</textField>
+				<textField pattern="" isBlankWhenNull="true">
+					<reportElement key="uzeich" mode="Transparent" x="104" y="69" width="120" height="12" isRemoveLineWhenBlank="true" forecolor="#000000" backcolor="#FFFFFF" uuid="de50fd72-dd99-45b0-9507-f001a81d4e19"/>
+					<box>
+						<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<bottomPen lineWidth="0.0" lineColor="#000000"/>
+						<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					</box>
+					<textElement textAlignment="Left" verticalAlignment="Top" rotation="None" markup="html">
+						<font fontName="Arial" size="9" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false"/>
+						<paragraph lineSpacing="Single"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{uzeich}]]></textFieldExpression>
+				</textField>
+				<textField pattern="" isBlankWhenNull="true">
+					<reportElement key="txtvertr" mode="Transparent" x="224" y="57" width="105" height="12" isRemoveLineWhenBlank="true" forecolor="#000000" backcolor="#FFFFFF" uuid="90ec2faa-1253-4839-8506-aeb0579c39eb">
+						<printWhenExpression><![CDATA[new Boolean($F{ekvk}.equals("3"))]]></printWhenExpression>
+					</reportElement>
+					<box>
+						<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<bottomPen lineWidth="0.0" lineColor="#000000"/>
+						<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					</box>
+					<textElement textAlignment="Left" verticalAlignment="Top" rotation="None" markup="none">
+						<font fontName="Arial" size="9" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false"/>
+						<paragraph lineSpacing="Single"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{txtvertr}]]></textFieldExpression>
+				</textField>
+				<textField pattern="" isBlankWhenNull="true">
+					<reportElement key="vertr" mode="Transparent" x="329" y="57" width="176" height="12" isRemoveLineWhenBlank="true" forecolor="#000000" backcolor="#FFFFFF" uuid="21e316fb-f477-4937-b885-c412a8313331">
+						<printWhenExpression><![CDATA[new Boolean($F{ekvk}.equals("3"))]]></printWhenExpression>
+					</reportElement>
+					<box>
+						<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<bottomPen lineWidth="0.0" lineColor="#000000"/>
+						<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					</box>
+					<textElement textAlignment="Left" verticalAlignment="Top" rotation="None" markup="none">
+						<font fontName="Arial" size="9" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false"/>
+						<paragraph lineSpacing="Single"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{vertr}]]></textFieldExpression>
+				</textField>
+				<textField pattern="" isBlankWhenNull="true">
+					<reportElement key="txtbetr" mode="Transparent" x="0" y="105" width="104" height="12" isRemoveLineWhenBlank="true" forecolor="#000000" backcolor="#FFFFFF" uuid="ca03f670-54db-4382-96b5-54eafd84b98c">
+						<printWhenExpression><![CDATA[!$F{betr}.isEmpty() ? Boolean.TRUE : Boolean.FALSE]]></printWhenExpression>
+					</reportElement>
+					<box>
+						<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<bottomPen lineWidth="0.0" lineColor="#000000"/>
+						<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					</box>
+					<textElement textAlignment="Left" verticalAlignment="Top" rotation="None" markup="none">
+						<font fontName="Arial" size="9" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false"/>
+						<paragraph lineSpacing="Single"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{txtbetr}]]></textFieldExpression>
+				</textField>
+				<textField pattern="" isBlankWhenNull="true">
+					<reportElement key="betr" mode="Transparent" x="104" y="105" width="401" height="12" isRemoveLineWhenBlank="true" forecolor="#000000" backcolor="#FFFFFF" uuid="aafa65a7-711e-46a6-bb4a-8577d2bce0fd"/>
+					<box>
+						<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<bottomPen lineWidth="0.0" lineColor="#000000"/>
+						<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					</box>
+					<textElement textAlignment="Left" verticalAlignment="Top" rotation="None" markup="html">
+						<font fontName="Arial" size="9" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false"/>
+						<paragraph lineSpacing="Single"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{betr}]]></textFieldExpression>
+				</textField>
+				<textField isStretchWithOverflow="true" pattern="" isBlankWhenNull="true">
+					<reportElement key="txtbefax" mode="Transparent" x="0" y="117" width="104" height="12" isRemoveLineWhenBlank="true" forecolor="#000000" backcolor="#FFFFFF" uuid="c2331017-3142-4542-9d98-ff6fed080dc6">
+						<printWhenExpression><![CDATA[!$F{befax}.isEmpty() ? Boolean.TRUE : Boolean.FALSE]]></printWhenExpression>
+					</reportElement>
+					<box>
+						<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<bottomPen lineWidth="0.0" lineColor="#000000"/>
+						<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					</box>
+					<textElement textAlignment="Left" verticalAlignment="Top" rotation="None" markup="none">
+						<font fontName="Arial" size="9" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false"/>
+						<paragraph lineSpacing="Single"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{txtbefax}]]></textFieldExpression>
+				</textField>
+				<textField isStretchWithOverflow="true" pattern="" isBlankWhenNull="true">
+					<reportElement key="befax" stretchType="RelativeToBandHeight" mode="Opaque" x="104" y="117" width="401" height="12" isRemoveLineWhenBlank="true" forecolor="#000000" backcolor="#FFFFFF" uuid="779f98b8-fdc4-4ab1-8818-568e1e1d8b16"/>
+					<box>
+						<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<bottomPen lineWidth="0.0" lineColor="#000000"/>
+						<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					</box>
+					<textElement textAlignment="Left" verticalAlignment="Top" rotation="None" markup="none">
+						<font fontName="Arial" size="9" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false"/>
+						<paragraph lineSpacing="Single"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{befax}]]></textFieldExpression>
+				</textField>
+				<textField pattern="" isBlankWhenNull="true">
+					<reportElement key="txtustid" mode="Transparent" x="0" y="81" width="104" height="12" isRemoveLineWhenBlank="true" forecolor="#000000" backcolor="#FFFFFF" uuid="7013a377-bda9-42ac-8a27-3ae8d3166b18"/>
+					<box>
+						<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<bottomPen lineWidth="0.0" lineColor="#000000"/>
+						<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					</box>
+					<textElement textAlignment="Left" verticalAlignment="Top" rotation="None" markup="none">
+						<font fontName="Arial" size="9" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false"/>
+						<paragraph lineSpacing="Single"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{txtustid}]]></textFieldExpression>
+				</textField>
+				<textField pattern="" isBlankWhenNull="true">
+					<reportElement key="ustid" mode="Transparent" x="104" y="81" width="120" height="12" isRemoveLineWhenBlank="true" forecolor="#000000" backcolor="#FFFFFF" uuid="9b9628b1-f2eb-4d58-a31d-a3cd878350cc"/>
+					<box>
+						<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<bottomPen lineWidth="0.0" lineColor="#000000"/>
+						<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					</box>
+					<textElement textAlignment="Left" verticalAlignment="Top" rotation="None" markup="html">
+						<font fontName="Arial" size="9" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false"/>
+						<paragraph lineSpacing="Single"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{ustid}]]></textFieldExpression>
+				</textField>
+				<textField pattern="" isBlankWhenNull="true">
+					<reportElement key="txtsteunr" mode="Transparent" x="0" y="93" width="104" height="12" isRemoveLineWhenBlank="true" forecolor="#000000" backcolor="#FFFFFF" uuid="250c4446-1db0-42ea-be4e-a8063bfc9e7c"/>
+					<box>
+						<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<bottomPen lineWidth="0.0" lineColor="#000000"/>
+						<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					</box>
+					<textElement textAlignment="Left" verticalAlignment="Top" rotation="None" markup="none">
+						<font fontName="Arial" size="9" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false"/>
+						<paragraph lineSpacing="Single"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{txtsteunr}]]></textFieldExpression>
+				</textField>
+				<textField pattern="" isBlankWhenNull="true">
+					<reportElement key="steunr" mode="Transparent" x="104" y="93" width="120" height="12" isRemoveLineWhenBlank="true" forecolor="#000000" backcolor="#FFFFFF" uuid="511c4239-487f-4b28-8311-16afc0d14adb"/>
+					<box>
+						<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<bottomPen lineWidth="0.0" lineColor="#000000"/>
+						<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					</box>
+					<textElement textAlignment="Left" verticalAlignment="Top" rotation="None" markup="html">
+						<font fontName="Arial" size="9" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false"/>
+						<paragraph lineSpacing="Single"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{steunr}]]></textFieldExpression>
+				</textField>
+				<textField pattern="" isBlankWhenNull="false">
+					<reportElement key="page" positionType="Float" mode="Transparent" x="410" y="5" width="94" height="15" forecolor="#000000" backcolor="#FFFFFF" uuid="b3e091d1-49fa-4926-aec8-56abfe34f528"/>
+					<box>
+						<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<bottomPen lineWidth="0.0" lineColor="#000000"/>
+						<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					</box>
+					<textElement textAlignment="Right" verticalAlignment="Top" rotation="None" markup="none">
+						<font fontName="Arial" size="9" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false"/>
+						<paragraph lineSpacing="Single"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{page} + " " +String.valueOf($V{PAGE_NUMBER})]]></textFieldExpression>
+				</textField>
+				<textField pattern="" isBlankWhenNull="true">
+					<reportElement key="txtlieffrbez" mode="Transparent" x="224" y="45" width="105" height="12" isRemoveLineWhenBlank="true" forecolor="#000000" backcolor="#FFFFFF" uuid="4d9f61f1-6af9-4aef-9b2f-238c320be356">
+						<printWhenExpression><![CDATA[("3".equals($F{ekvk}) && !"".equals($F{frbez})) ? Boolean.TRUE :
+Boolean.FALSE]]></printWhenExpression>
+					</reportElement>
+					<box>
+						<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<bottomPen lineWidth="0.0" lineColor="#000000"/>
+						<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					</box>
+					<textElement textAlignment="Left" verticalAlignment="Top" rotation="None" markup="none">
+						<font fontName="Arial" size="9" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false"/>
+						<paragraph lineSpacing="Single"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{txtlieffrbez}]]></textFieldExpression>
+				</textField>
+			</band>
+		</groupHeader>
+		<groupFooter>
+			<band splitType="Stretch"/>
+		</groupFooter>
+	</group>
+	<group name="Tel">
+		<groupExpression><![CDATA[]]></groupExpression>
+		<groupHeader>
+			<band height="12" splitType="Stretch">
+				<textField isStretchWithOverflow="true" pattern="" isBlankWhenNull="true">
+					<reportElement key="txtbetel" positionType="Float" mode="Opaque" x="0" y="0" width="104" height="12" isRemoveLineWhenBlank="true" isPrintWhenDetailOverflows="true" forecolor="#000000" backcolor="#FFFFFF" uuid="a3f74916-038a-4c3c-a691-c50f84b829f2">
+						<printWhenExpression><![CDATA[!$F{betel}.isEmpty() ? Boolean.TRUE : Boolean.FALSE]]></printWhenExpression>
+					</reportElement>
+					<box>
+						<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<bottomPen lineWidth="0.0" lineColor="#000000"/>
+						<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					</box>
+					<textElement textAlignment="Left" verticalAlignment="Top" rotation="None" markup="none">
+						<font fontName="Arial" size="9" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false"/>
+						<paragraph lineSpacing="Single"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{txtbetel}]]></textFieldExpression>
+				</textField>
+				<textField isStretchWithOverflow="true" pattern="" isBlankWhenNull="true">
+					<reportElement key="betel" positionType="Float" stretchType="RelativeToTallestObject" mode="Opaque" x="104" y="0" width="401" height="12" isRemoveLineWhenBlank="true" isPrintWhenDetailOverflows="true" forecolor="#000000" backcolor="#FFFFFF" uuid="2291b658-dff7-41d0-bf4a-a47309e88d09"/>
+					<box>
+						<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<bottomPen lineWidth="0.0" lineColor="#000000"/>
+						<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					</box>
+					<textElement textAlignment="Left" verticalAlignment="Top" rotation="None" markup="html">
+						<font fontName="Arial" size="9" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false"/>
+						<paragraph lineSpacing="Single"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{betel}]]></textFieldExpression>
+				</textField>
+			</band>
+		</groupHeader>
+		<groupFooter>
+			<band splitType="Stretch"/>
+		</groupFooter>
+	</group>
+	<group name="Email">
+		<groupExpression><![CDATA[]]></groupExpression>
+		<groupHeader>
+			<band height="25" splitType="Stretch">
+				<textField isStretchWithOverflow="true" pattern="" isBlankWhenNull="true">
+					<reportElement key="txtbeemail" positionType="Float" mode="Opaque" x="0" y="0" width="104" height="12" isRemoveLineWhenBlank="true" isPrintWhenDetailOverflows="true" forecolor="#000000" backcolor="#FFFFFF" uuid="b6152b6c-107c-408e-a496-982fb2d2c6e4">
+						<printWhenExpression><![CDATA[!$F{beemail}.isEmpty() ? Boolean.TRUE : Boolean.FALSE]]></printWhenExpression>
+					</reportElement>
+					<box>
+						<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<bottomPen lineWidth="0.0" lineColor="#000000"/>
+						<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					</box>
+					<textElement textAlignment="Left" verticalAlignment="Top" rotation="None" markup="none">
+						<font fontName="Arial" size="9" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false"/>
+						<paragraph lineSpacing="Single"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{txtbeemail}]]></textFieldExpression>
+				</textField>
+				<textField isStretchWithOverflow="true" pattern="" isBlankWhenNull="true">
+					<reportElement key="beemail" positionType="Float" stretchType="RelativeToTallestObject" mode="Transparent" x="104" y="0" width="401" height="12" isRemoveLineWhenBlank="true" isPrintWhenDetailOverflows="true" forecolor="#000000" backcolor="#FFFFFF" uuid="0bfc3ecb-9067-4231-99b3-81133c14f3f2"/>
+					<box>
+						<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<bottomPen lineWidth="0.0" lineColor="#000000"/>
+						<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					</box>
+					<textElement textAlignment="Left" verticalAlignment="Top" rotation="None" markup="html">
+						<font fontName="Arial" size="9" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false"/>
+						<paragraph lineSpacing="Single"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{beemail}]]></textFieldExpression>
+				</textField>
+			</band>
+		</groupHeader>
+		<groupFooter>
+			<band splitType="Stretch"/>
+		</groupFooter>
+	</group>
+	<group name="Rumpf">
+		<groupExpression><![CDATA[null]]></groupExpression>
+		<groupHeader>
+			<band height="30" splitType="Stretch">
+				<printWhenExpression><![CDATA[new Boolean(!($P{LAYOUT_TABLE} == null || $P{LAYOUT_TABLE} == ""))]]></printWhenExpression>
+				<subreport isUsingCache="true">
+					<reportElement key="TABELLE" mode="Transparent" x="0" y="0" width="505" height="30" forecolor="#000000" backcolor="#FFFFFF" uuid="85d473c4-fa77-44bc-88d1-aa0810c9fc4c"/>
+					<dataSourceExpression><![CDATA[((de.abas.erp.print.core.jasper.data.ABASXmlDataSource) $P{REPORT_DATA_SOURCE}).dataSource($P{ABAS_DATASOURCE}, -1)]]></dataSourceExpression>
+					<subreportExpression><![CDATA[$P{LAYOUT_TABLE}]]></subreportExpression>
+				</subreport>
+			</band>
+		</groupHeader>
+		<groupFooter>
+			<band splitType="Stretch"/>
+		</groupFooter>
+	</group>
+	<group name="MFG1">
+		<groupExpression><![CDATA[null]]></groupExpression>
+		<groupHeader>
+			<band height="60" splitType="Stretch">
+				<printWhenExpression><![CDATA[new Boolean(!$F{mfg1}.equals(""))]]></printWhenExpression>
+				<textField isStretchWithOverflow="true" pattern="" isBlankWhenNull="true">
+					<reportElement key="mfg1" mode="Transparent" x="0" y="25" width="505" height="12" isRemoveLineWhenBlank="true" forecolor="#000001" backcolor="#FFFFFF" uuid="d4b3f803-9029-4a71-bfa0-63f5798ef814"/>
+					<box>
+						<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<bottomPen lineWidth="0.0" lineColor="#000000"/>
+						<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					</box>
+					<textElement textAlignment="Left" verticalAlignment="Top" rotation="None" markup="html">
+						<font fontName="Arial" size="9" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false"/>
+						<paragraph lineSpacing="Single"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{mfg1}]]></textFieldExpression>
+				</textField>
+			</band>
+		</groupHeader>
+		<groupFooter>
+			<band splitType="Stretch"/>
+		</groupFooter>
+	</group>
+	<group name="unter">
+		<groupExpression><![CDATA[null]]></groupExpression>
+		<groupHeader>
+			<band height="12" splitType="Stretch">
+				<printWhenExpression><![CDATA[new Boolean(!$F{unterschrift}.equals(""))]]></printWhenExpression>
+				<textField isStretchWithOverflow="true" pattern="" isBlankWhenNull="true">
+					<reportElement key="unterschrift" mode="Transparent" x="0" y="0" width="505" height="12" isRemoveLineWhenBlank="true" forecolor="#000001" backcolor="#FFFFFF" uuid="9c6b6d04-7d81-44e2-a20a-59a93a253ee7"/>
+					<box>
+						<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<bottomPen lineWidth="0.0" lineColor="#000000"/>
+						<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					</box>
+					<textElement textAlignment="Left" verticalAlignment="Top" rotation="None" markup="html">
+						<font fontName="Arial" size="9" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false"/>
+						<paragraph lineSpacing="Single"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{unterschrift}]]></textFieldExpression>
+				</textField>
+			</band>
+		</groupHeader>
+		<groupFooter>
+			<band splitType="Stretch"/>
+		</groupFooter>
+	</group>
+	<group name="MFG2">
+		<groupExpression><![CDATA[null]]></groupExpression>
+		<groupHeader>
+			<band height="12" splitType="Stretch">
+				<printWhenExpression><![CDATA[new Boolean(!$F{mfg2}.equals(""))]]></printWhenExpression>
+				<textField isStretchWithOverflow="true" pattern="" isBlankWhenNull="true">
+					<reportElement key="mfg2" positionType="Float" mode="Transparent" x="0" y="0" width="505" height="12" isRemoveLineWhenBlank="true" forecolor="#000001" backcolor="#FFFFFF" uuid="b9b3d3de-637a-432d-9ecc-5ae5267e3404"/>
+					<box>
+						<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<bottomPen lineWidth="0.0" lineColor="#000000"/>
+						<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					</box>
+					<textElement textAlignment="Left" verticalAlignment="Top" rotation="None" markup="html">
+						<font fontName="Arial" size="9" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false"/>
+						<paragraph lineSpacing="Single"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{mfg2}]]></textFieldExpression>
+				</textField>
+			</band>
+		</groupHeader>
+		<groupFooter>
+			<band splitType="Stretch"/>
+		</groupFooter>
+	</group>
+	<group name="MFG3">
+		<groupExpression><![CDATA[null]]></groupExpression>
+		<groupHeader>
+			<band height="12" splitType="Stretch">
+				<printWhenExpression><![CDATA[new Boolean(!$F{mfg3}.equals(""))]]></printWhenExpression>
+				<textField isStretchWithOverflow="true" pattern="" isBlankWhenNull="true">
+					<reportElement key="mfg3" positionType="Float" mode="Transparent" x="0" y="0" width="505" height="12" isRemoveLineWhenBlank="true" forecolor="#000001" backcolor="#FFFFFF" uuid="9f48b85f-f56a-400d-b9f2-057899f11c04"/>
+					<box>
+						<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<bottomPen lineWidth="0.0" lineColor="#000000"/>
+						<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					</box>
+					<textElement textAlignment="Left" verticalAlignment="Top" rotation="None" markup="html">
+						<font fontName="Arial" size="9" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false"/>
+						<paragraph lineSpacing="Single"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{mfg3}]]></textFieldExpression>
+				</textField>
+			</band>
+		</groupHeader>
+		<groupFooter>
+			<band splitType="Stretch"/>
+		</groupFooter>
+	</group>
+	<group name="MFG4">
+		<groupExpression><![CDATA[null]]></groupExpression>
+		<groupHeader>
+			<band height="12" splitType="Stretch">
+				<printWhenExpression><![CDATA[new Boolean(!$F{mfg4}.equals(""))]]></printWhenExpression>
+				<textField isStretchWithOverflow="true" pattern="" isBlankWhenNull="true">
+					<reportElement key="mfg4" positionType="Float" mode="Transparent" x="0" y="0" width="505" height="12" isRemoveLineWhenBlank="true" forecolor="#000001" backcolor="#FFFFFF" uuid="5d393c7e-9157-46d0-82c6-7f7490a432b0"/>
+					<box>
+						<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<bottomPen lineWidth="0.0" lineColor="#000000"/>
+						<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					</box>
+					<textElement textAlignment="Left" verticalAlignment="Top" rotation="None" markup="html">
+						<font fontName="Arial" size="9" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false"/>
+						<paragraph lineSpacing="Single"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{mfg4}]]></textFieldExpression>
+				</textField>
+			</band>
+		</groupHeader>
+		<groupFooter>
+			<band splitType="Stretch"/>
+		</groupFooter>
+	</group>
+	<group name="MSG5">
+		<groupExpression><![CDATA[null]]></groupExpression>
+		<groupHeader>
+			<band height="12" splitType="Stretch">
+				<printWhenExpression><![CDATA[new Boolean(!$F{mfg5}.equals(""))]]></printWhenExpression>
+				<textField isStretchWithOverflow="true" pattern="" isBlankWhenNull="true">
+					<reportElement key="mfg5" positionType="Float" mode="Transparent" x="0" y="0" width="505" height="12" isRemoveLineWhenBlank="true" forecolor="#000001" backcolor="#FFFFFF" uuid="718f8884-ad8b-422d-8e95-03f80f35ea9a"/>
+					<box>
+						<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<bottomPen lineWidth="0.0" lineColor="#000000"/>
+						<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+					</box>
+					<textElement textAlignment="Left" verticalAlignment="Top" rotation="None" markup="html">
+						<font fontName="Arial" size="9" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false"/>
+						<paragraph lineSpacing="Single"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{mfg5}]]></textFieldExpression>
+				</textField>
+			</band>
+		</groupHeader>
+		<groupFooter>
+			<band splitType="Stretch"/>
+		</groupFooter>
+	</group>
+	<group name="ANLAGE">
+		<groupExpression><![CDATA[null]]></groupExpression>
+		<groupHeader>
+			<band height="42" splitType="Stretch">
+				<printWhenExpression><![CDATA[new Boolean(!$F{anlagen}.equals(""))]]></printWhenExpression>
+				<textField isStretchWithOverflow="true" pattern="" isBlankWhenNull="true">
+					<reportElement key="txtanlagen" positionType="Float" mode="Transparent" x="0" y="30" width="63" height="12" isRemoveLineWhenBlank="true" forecolor="#000001" backcolor="#FFFFFF" uuid="11bdd63d-a508-4238-8fe7-be4a636052d8"/>
+					<box>
+						<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<bottomPen lineWidth="0.0" lineColor="#000000"/>
+						<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					</box>
+					<textElement textAlignment="Left" verticalAlignment="Top" rotation="None" markup="none">
+						<font fontName="Arial" size="9" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false"/>
+						<paragraph lineSpacing="Single"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{txtanlagen}]]></textFieldExpression>
+				</textField>
+				<textField isStretchWithOverflow="true" pattern="" isBlankWhenNull="true">
+					<reportElement key="anlagen" positionType="Float" mode="Transparent" x="63" y="30" width="441" height="12" isRemoveLineWhenBlank="true" forecolor="#000001" backcolor="#FFFFFF" uuid="9eaf4f7d-3f9a-4bb2-b277-b94d7c2adf15"/>
+					<box>
+						<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<bottomPen lineWidth="0.0" lineColor="#000000"/>
+						<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					</box>
+					<textElement textAlignment="Left" verticalAlignment="Top" rotation="None" markup="none">
+						<font fontName="Arial" size="9" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false"/>
+						<paragraph lineSpacing="Single"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{anlagen}]]></textFieldExpression>
+				</textField>
+			</band>
+		</groupHeader>
+		<groupFooter>
+			<band splitType="Stretch"/>
+		</groupFooter>
+	</group>
+	<group name="Unterschrift">
+		<groupExpression><![CDATA[]]></groupExpression>
+		<groupHeader>
+			<band height="42" splitType="Stretch">
+				<printWhenExpression><![CDATA["1".equals($F{raw_udruck}) ? Boolean.TRUE : Boolean.FALSE]]></printWhenExpression>
+				<line>
+					<reportElement key="line-2" x="22" y="25" width="177" height="1" uuid="0e4f93f2-cb2e-4638-b2c4-d518357b0e4a"/>
+				</line>
+				<line>
+					<reportElement key="line-3" x="281" y="25" width="177" height="1" uuid="e3982b97-51db-469e-9b25-0875548d7c0d"/>
+				</line>
+				<textField isStretchWithOverflow="true" pattern="" isBlankWhenNull="true">
+					<reportElement key="textField-49" positionType="Float" mode="Transparent" x="22" y="30" width="177" height="12" isRemoveLineWhenBlank="true" forecolor="#000001" backcolor="#FFFFFF" uuid="eb9f9c96-e1d1-4561-81cb-465d4b0a1d99"/>
+					<box>
+						<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<bottomPen lineWidth="0.0" lineColor="#000000"/>
+						<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					</box>
+					<textElement textAlignment="Left" verticalAlignment="Top" rotation="None" markup="none">
+						<font fontName="Arial" size="9" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false"/>
+						<paragraph lineSpacing="Single"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{txtortdatum}]]></textFieldExpression>
+				</textField>
+				<textField isStretchWithOverflow="true" pattern="" isBlankWhenNull="true">
+					<reportElement key="textField-50" positionType="Float" mode="Transparent" x="280" y="30" width="177" height="12" isRemoveLineWhenBlank="true" forecolor="#000001" backcolor="#FFFFFF" uuid="3274f979-6db7-49ff-a60b-4e8e11aa4b37"/>
+					<box>
+						<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+						<bottomPen lineWidth="0.0" lineColor="#000000"/>
+						<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					</box>
+					<textElement textAlignment="Left" verticalAlignment="Top" rotation="None" markup="none">
+						<font fontName="Arial" size="9" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false"/>
+						<paragraph lineSpacing="Single"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{txtunterfirma}]]></textFieldExpression>
+				</textField>
+			</band>
+		</groupHeader>
+		<groupFooter>
+			<band splitType="Stretch"/>
+		</groupFooter>
+	</group>
+	<background>
+		<band height="272" splitType="Stretch">
+			<textField>
+				<reportElement x="190" y="190" width="228" height="67" forecolor="#CCCCCC" uuid="77495b7d-9753-4464-bba8-3ce61a2104bb">
+					<printWhenExpression><![CDATA[new Boolean(($P{pkopie}!=null) && (!$P{pkopie}.isEmpty()))]]></printWhenExpression>
+				</reportElement>
+				<textElement>
+					<font size="40"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{pkopie}]]></textFieldExpression>
+			</textField>
+		</band>
+	</background>
+	<title>
+		<band splitType="Stretch"/>
+	</title>
+	<pageHeader>
+		<band height="44" splitType="Stretch">
+			<printWhenExpression><![CDATA[new Boolean($V{PAGE_NUMBER}.intValue() > 1)]]></printWhenExpression>
+			<textField pattern="" isBlankWhenNull="true">
+				<reportElement key="vom" mode="Transparent" x="244" y="10" width="58" height="11" isRemoveLineWhenBlank="true" forecolor="#000000" backcolor="#FFFFFF" uuid="a8c2ae64-d2dc-4bc8-8013-b4df41531035">
+					<printWhenExpression><![CDATA[new Boolean(($F{ekvk}.equals("3")) || (($F{ekvk}.equals("4")) && (!$F{vtyp}.equals("4")) && (!$F{vtyp}.equals("5"))))]]></printWhenExpression>
+				</reportElement>
+				<box>
+					<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="0.0" lineColor="#000000"/>
+					<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement textAlignment="Left" verticalAlignment="Top" rotation="None" markup="none">
+					<font fontName="Arial" size="9" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false"/>
+					<paragraph lineSpacing="Single"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{vom}]]></textFieldExpression>
+			</textField>
+			<line>
+				<reportElement key="line-1" mode="Transparent" x="0" y="40" width="505" height="1" forecolor="#000002" backcolor="#FFFFFF" uuid="94a6c88e-57c6-4ea5-9d76-1647d0ae73f9"/>
+				<graphicElement fill="Solid">
+					<pen lineWidth="0.25" lineStyle="Solid"/>
+				</graphicElement>
+			</line>
+			<textField pattern="" isBlankWhenNull="true">
+				<reportElement key="num" mode="Transparent" x="144" y="10" width="55" height="11" isRemoveLineWhenBlank="true" forecolor="#000000" backcolor="#FFFFFF" uuid="c764187b-e5c3-4341-b6ee-ec7911640562">
+					<printWhenExpression><![CDATA[new Boolean(($F{ekvk}.equals("3")) || (($F{ekvk}.equals("4")) && (!$F{vtyp}.equals("4")) && (!$F{vtyp}.equals("5"))))]]></printWhenExpression>
+				</reportElement>
+				<box>
+					<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="0.0" lineColor="#000000"/>
+					<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement textAlignment="Left" verticalAlignment="Top" rotation="None" markup="none">
+					<font fontName="Arial" size="9" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false"/>
+					<paragraph lineSpacing="Single"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{num}]]></textFieldExpression>
+			</textField>
+			<textField pattern="" isBlankWhenNull="true">
+				<reportElement key="txtvom" mode="Transparent" x="200" y="10" width="41" height="11" isRemoveLineWhenBlank="true" forecolor="#000000" backcolor="#FFFFFF" uuid="555fb4ff-97a8-490c-b549-4b1a1b80fc95">
+					<printWhenExpression><![CDATA[new Boolean(($F{ekvk}.equals("3")) || (($F{ekvk}.equals("4")) && (!$F{vtyp}.equals("4")) && (!$F{vtyp}.equals("5"))))]]></printWhenExpression>
+				</reportElement>
+				<box>
+					<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="0.0" lineColor="#000000"/>
+					<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement textAlignment="Right" verticalAlignment="Top" rotation="None" markup="none">
+					<font fontName="Arial" size="9" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false"/>
+					<paragraph lineSpacing="Single"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{txtvom}]]></textFieldExpression>
+			</textField>
+			<textField pattern="" isBlankWhenNull="true">
+				<reportElement key="kuli" mode="Transparent" x="358" y="10" width="47" height="11" isRemoveLineWhenBlank="true" forecolor="#000000" backcolor="#FFFFFF" uuid="d082d674-526d-4775-9299-50c6da57ff48">
+					<printWhenExpression><![CDATA[new Boolean(($F{ekvk}.equals("3")) || (($F{ekvk}.equals("4")) && (!$F{vtyp}.equals("4")) && (!$F{vtyp}.equals("5"))))]]></printWhenExpression>
+				</reportElement>
+				<box>
+					<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="0.0" lineColor="#000000"/>
+					<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement textAlignment="Left" verticalAlignment="Top" rotation="None" markup="html">
+					<font fontName="Arial" size="9" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false"/>
+					<paragraph lineSpacing="Single"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{kuli}]]></textFieldExpression>
+			</textField>
+			<textField pattern="" isBlankWhenNull="true">
+				<reportElement key="txtkl" mode="Transparent" x="302" y="10" width="55" height="11" isRemoveLineWhenBlank="true" forecolor="#000000" backcolor="#FFFFFF" uuid="aff7ccba-7c93-42ac-b809-543e6b9b8e54">
+					<printWhenExpression><![CDATA[new Boolean(($F{ekvk}.equals("3")) || (($F{ekvk}.equals("4")) && (!$F{vtyp}.equals("4")) && (!$F{vtyp}.equals("5"))))]]></printWhenExpression>
+				</reportElement>
+				<box>
+					<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="0.0" lineColor="#000000"/>
+					<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement textAlignment="Right" verticalAlignment="Top" rotation="None" markup="html">
+					<font fontName="Arial" size="9" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false"/>
+					<paragraph lineSpacing="Single"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{textkl}]]></textFieldExpression>
+			</textField>
+			<textField pattern="" isBlankWhenNull="true">
+				<reportElement key="ueber" mode="Transparent" x="0" y="10" width="142" height="11" isRemoveLineWhenBlank="true" forecolor="#000000" backcolor="#FFFFFF" uuid="c1650a97-efdf-4e54-8c99-38aacd1d7fa6">
+					<printWhenExpression><![CDATA[new Boolean(($F{ekvk}.equals("3")) || (($F{ekvk}.equals("4")) && (!$F{vtyp}.equals("4")) && (!$F{vtyp}.equals("5"))))]]></printWhenExpression>
+				</reportElement>
+				<box>
+					<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="0.0" lineColor="#000000"/>
+					<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement textAlignment="Left" verticalAlignment="Top" rotation="None" markup="html">
+					<font fontName="Arial" size="9" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false"/>
+					<paragraph lineSpacing="Single"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{ueber}]]></textFieldExpression>
+			</textField>
+			<textField pattern="" isBlankWhenNull="true">
+				<reportElement key="vom" mode="Transparent" x="244" y="22" width="58" height="11" isRemoveLineWhenBlank="true" forecolor="#000000" backcolor="#FFFFFF" uuid="af07ef4a-57b6-48b5-ac56-2f83a9af8088">
+					<printWhenExpression><![CDATA[new Boolean($F{ekvk}.equals("4") && ($F{vtyp}.equals("4") || $F{vtyp}.equals("5")))]]></printWhenExpression>
+				</reportElement>
+				<box>
+					<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="0.0" lineColor="#000000"/>
+					<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement textAlignment="Left" verticalAlignment="Top" rotation="None" markup="none">
+					<font fontName="Arial" size="9" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false"/>
+					<paragraph lineSpacing="Single"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{vom}]]></textFieldExpression>
+			</textField>
+			<textField pattern="" isBlankWhenNull="true">
+				<reportElement key="ebeleg" mode="Transparent" x="22" y="22" width="178" height="11" isRemoveLineWhenBlank="true" forecolor="#000000" backcolor="#FFFFFF" uuid="f55a3b67-8af1-4c9b-8217-4fb0cb5a55e5">
+					<printWhenExpression><![CDATA[new Boolean($F{ekvk}.equals("4") && ($F{vtyp}.equals("4") || $F{vtyp}.equals("5")))]]></printWhenExpression>
+				</reportElement>
+				<box>
+					<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="0.0" lineColor="#000000"/>
+					<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement textAlignment="Left" verticalAlignment="Top" rotation="None" markup="none">
+					<font fontName="Arial" size="9" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false"/>
+					<paragraph lineSpacing="Single"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{ebeleg}]]></textFieldExpression>
+			</textField>
+			<textField pattern="" isBlankWhenNull="true">
+				<reportElement key="txtvom" mode="Transparent" x="200" y="22" width="41" height="11" isRemoveLineWhenBlank="true" forecolor="#000000" backcolor="#FFFFFF" uuid="43110275-c21e-420b-b111-10a292afc638">
+					<printWhenExpression><![CDATA[new Boolean($F{ekvk}.equals("4") && ($F{vtyp}.equals("4") || $F{vtyp}.equals("5")))]]></printWhenExpression>
+				</reportElement>
+				<box>
+					<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="0.0" lineColor="#000000"/>
+					<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement textAlignment="Right" verticalAlignment="Top" rotation="None" markup="none">
+					<font fontName="Arial" size="9" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false"/>
+					<paragraph lineSpacing="Single"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{txtvom}]]></textFieldExpression>
+			</textField>
+			<textField pattern="" isBlankWhenNull="true">
+				<reportElement key="kuli" mode="Transparent" x="358" y="22" width="47" height="11" isRemoveLineWhenBlank="true" forecolor="#000000" backcolor="#FFFFFF" uuid="45456845-f8ec-446c-aff3-6a71da21b2bb">
+					<printWhenExpression><![CDATA[new Boolean($F{ekvk}.equals("4") && ($F{vtyp}.equals("4") || $F{vtyp}.equals("5")))]]></printWhenExpression>
+				</reportElement>
+				<box>
+					<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="0.0" lineColor="#000000"/>
+					<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement textAlignment="Left" verticalAlignment="Top" rotation="None" markup="html">
+					<font fontName="Arial" size="9" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false"/>
+					<paragraph lineSpacing="Single"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{kuli}]]></textFieldExpression>
+			</textField>
+			<textField pattern="" isBlankWhenNull="true">
+				<reportElement key="textkl" mode="Transparent" x="302" y="22" width="55" height="11" isRemoveLineWhenBlank="true" forecolor="#000000" backcolor="#FFFFFF" uuid="1e7fede7-6bd0-481f-9fcc-cadc4b529631">
+					<printWhenExpression><![CDATA[new Boolean($F{ekvk}.equals("4") && ($F{vtyp}.equals("4") || $F{vtyp}.equals("5")))]]></printWhenExpression>
+				</reportElement>
+				<box>
+					<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="0.0" lineColor="#000000"/>
+					<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement textAlignment="Right" verticalAlignment="Top" rotation="None" markup="html">
+					<font fontName="Arial" size="9" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false"/>
+					<paragraph lineSpacing="Single"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{textkl}]]></textFieldExpression>
+			</textField>
+			<textField pattern="" isBlankWhenNull="true">
+				<reportElement key="txtnum" mode="Transparent" x="0" y="22" width="22" height="11" isRemoveLineWhenBlank="true" forecolor="#000000" backcolor="#FFFFFF" uuid="d40d841f-3299-49ca-9ff8-5336699f75cf">
+					<printWhenExpression><![CDATA[new Boolean($F{ekvk}.equals("4") && ($F{vtyp}.equals("4") || $F{vtyp}.equals("5")))]]></printWhenExpression>
+				</reportElement>
+				<box>
+					<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="0.0" lineColor="#000000"/>
+					<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement textAlignment="Left" verticalAlignment="Top" rotation="None" markup="none">
+					<font fontName="Arial" size="9" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false"/>
+					<paragraph lineSpacing="Single"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{txtnum}]]></textFieldExpression>
+			</textField>
+			<textField evaluationTime="Report" pattern="" isBlankWhenNull="false">
+				<reportElement key="textField-45" positionType="Float" mode="Transparent" x="481" y="22" width="24" height="11" forecolor="#000000" backcolor="#FFFFFF" uuid="9d907816-6514-4944-ae01-0cf08d0e6699">
+					<printWhenExpression><![CDATA[new Boolean($F{ekvk}.equals("4") && ($F{vtyp}.equals("4") || $F{vtyp}.equals("5")))]]></printWhenExpression>
+				</reportElement>
+				<box>
+					<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="0.0" lineColor="#000000"/>
+					<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement textAlignment="Left" verticalAlignment="Top" rotation="None" markup="none">
+					<font fontName="Arial" size="9" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false"/>
+					<paragraph lineSpacing="Single"/>
+				</textElement>
+				<textFieldExpression><![CDATA[String.valueOf($V{PAGE_NUMBER})]]></textFieldExpression>
+			</textField>
+			<textField evaluationTime="Report" pattern="" isBlankWhenNull="false">
+				<reportElement key="textField-46" positionType="Float" mode="Transparent" x="481" y="10" width="24" height="11" forecolor="#000000" backcolor="#FFFFFF" uuid="128e4083-7595-41cd-a01a-4ab7c55c7873">
+					<printWhenExpression><![CDATA[new Boolean(($F{ekvk}.equals("3")) || (($F{ekvk}.equals("4")) && (!$F{vtyp}.equals("4")) && (!$F{vtyp}.equals("5"))))]]></printWhenExpression>
+				</reportElement>
+				<box>
+					<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="0.0" lineColor="#000000"/>
+					<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement textAlignment="Left" verticalAlignment="Top" rotation="None" markup="none">
+					<font fontName="Arial" size="9" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false"/>
+					<paragraph lineSpacing="Single"/>
+				</textElement>
+				<textFieldExpression><![CDATA[String.valueOf($V{PAGE_NUMBER})]]></textFieldExpression>
+			</textField>
+			<textField pattern="" isBlankWhenNull="false">
+				<reportElement key="page" positionType="Float" mode="Transparent" x="405" y="22" width="75" height="11" forecolor="#000000" backcolor="#FFFFFF" uuid="0c78e8c8-a199-4c3f-b581-0eebe76b0dc7">
+					<printWhenExpression><![CDATA[new Boolean($F{ekvk}.equals("4") && ($F{vtyp}.equals("4") || $F{vtyp}.equals("5")))]]></printWhenExpression>
+				</reportElement>
+				<box>
+					<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="0.0" lineColor="#000000"/>
+					<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement textAlignment="Right" verticalAlignment="Top" rotation="None" markup="none">
+					<font fontName="Arial" size="9" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false"/>
+					<paragraph lineSpacing="Single"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{page} + " " + String.valueOf($V{PAGE_NUMBER})+" "+$F{txttvon}]]></textFieldExpression>
+			</textField>
+			<textField pattern="" isBlankWhenNull="false">
+				<reportElement key="page" positionType="Float" mode="Transparent" x="405" y="10" width="75" height="11" forecolor="#000000" backcolor="#FFFFFF" uuid="9ecab783-0a16-41c7-a66e-ed3244544392">
+					<printWhenExpression><![CDATA[new Boolean(($F{ekvk}.equals("3")) || (($F{ekvk}.equals("4")) && (!$F{vtyp}.equals("4")) && (!$F{vtyp}.equals("5"))))]]></printWhenExpression>
+				</reportElement>
+				<box>
+					<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="0.0" lineColor="#000000"/>
+					<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#FFFFFF"/>
+				</box>
+				<textElement textAlignment="Right" verticalAlignment="Top" rotation="None" markup="none">
+					<font fontName="Arial" size="9" isBold="false" isItalic="false" isUnderline="false" isStrikeThrough="false"/>
+					<paragraph lineSpacing="Single"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{page} + " " + String.valueOf($V{PAGE_NUMBER})+" "+$F{txttvon}]]></textFieldExpression>
+			</textField>
+		</band>
+	</pageHeader>
+	<columnHeader>
+		<band splitType="Stretch"/>
+	</columnHeader>
+	<detail>
+		<band splitType="Stretch"/>
+	</detail>
+	<columnFooter>
+		<band splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band height="66" splitType="Prevent">
+			<line>
+				<reportElement key="line" positionType="FixRelativeToBottom" mode="Transparent" x="0" y="13" width="515" height="1" forecolor="#000000" backcolor="#FFFFFF" uuid="0afde319-5a81-409d-97fc-853cfdd4f53d"/>
+				<graphicElement fill="Solid">
+					<pen lineWidth="0.25" lineStyle="Solid"/>
+				</graphicElement>
+			</line>
+			<line>
+				<reportElement key="line" positionType="FixRelativeToBottom" mode="Transparent" x="0" y="26" width="515" height="1" forecolor="#000000" backcolor="#FFFFFF" uuid="8455090e-24bd-416d-8fb9-7b7074ff3671"/>
+				<graphicElement fill="Solid">
+					<pen lineWidth="0.25" lineStyle="Solid"/>
+				</graphicElement>
+			</line>
+			<line>
+				<reportElement key="line" positionType="FixRelativeToBottom" mode="Transparent" x="99" y="0" width="1" height="65" forecolor="#000000" backcolor="#FFFFFF" uuid="51a8b968-9396-4a6d-8406-befbf453bb89"/>
+				<graphicElement fill="Solid">
+					<pen lineWidth="0.25" lineStyle="Solid"/>
+				</graphicElement>
+			</line>
+			<line>
+				<reportElement key="line" positionType="FixRelativeToBottom" mode="Transparent" x="168" y="1" width="1" height="65" forecolor="#000000" backcolor="#FFFFFF" uuid="0ad5ec63-dfd3-4dcb-9134-395a01c7eacf"/>
+				<graphicElement fill="Solid">
+					<pen lineWidth="0.25" lineStyle="Solid"/>
+				</graphicElement>
+			</line>
+			<textField isBlankWhenNull="false">
+				<reportElement key="textField" x="0" y="2" width="99" height="10" isRemoveLineWhenBlank="true" forecolor="#000000" uuid="b240fa9c-b63c-4ea0-b5cf-13cafb025754"/>
+				<box>
+					<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="0.0" lineColor="#000000"/>
+					<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement verticalAlignment="Middle" markup="none">
+					<font fontName="Arial" size="5" isBold="true" pdfFontName="Helvetica-Bold" isPdfEmbedded="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{firmaans}]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="false">
+				<reportElement key="textField" x="103" y="2" width="66" height="10" isRemoveLineWhenBlank="true" forecolor="#000000" uuid="e43f82ba-1779-4118-b1af-fa6a83eefc2c"/>
+				<box>
+					<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="0.0" lineColor="#000000"/>
+					<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement verticalAlignment="Middle" markup="none">
+					<font fontName="Arial" size="5" isBold="true" pdfFontName="Helvetica-Bold" isPdfEmbedded="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{vorstand1}]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="false">
+				<reportElement key="textField" x="0" y="28" width="99" height="10" isRemoveLineWhenBlank="true" forecolor="#000000" uuid="7d8a4136-b592-4563-9e51-d343cd3696dc"/>
+				<box>
+					<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="0.0" lineColor="#000000"/>
+					<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement verticalAlignment="Middle" markup="none">
+					<font fontName="Arial" size="5" isBold="true" pdfFontName="Helvetica-Bold" isPdfEmbedded="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{vorsitz2}]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="false">
+				<reportElement key="textField" x="172" y="2" width="78" height="10" isRemoveLineWhenBlank="true" forecolor="#000000" uuid="6270fba1-b358-4a43-8d71-01048b14c29d"/>
+				<box>
+					<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="0.0" lineColor="#000000"/>
+					<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement verticalAlignment="Middle" markup="none">
+					<font fontName="Arial" size="5" isBold="true" pdfFontName="Helvetica-Bold" isPdfEmbedded="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{ybankbez1}]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="false">
+				<reportElement key="textField" x="0" y="15" width="99" height="10" isRemoveLineWhenBlank="true" forecolor="#000000" uuid="95a45e00-a7ac-451f-9449-c48d54ca3b12"/>
+				<box>
+					<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="0.0" lineColor="#000000"/>
+					<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement verticalAlignment="Middle" markup="none">
+					<font fontName="Arial" size="5" isBold="true" pdfFontName="Helvetica-Bold" isPdfEmbedded="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{vorsitz1}]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="false">
+				<reportElement key="textField" x="103" y="15" width="65" height="10" isRemoveLineWhenBlank="true" forecolor="#000000" uuid="85bbb156-8b7e-4261-8a24-17bf90fd1530"/>
+				<box>
+					<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="0.0" lineColor="#000000"/>
+					<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement verticalAlignment="Middle" markup="none">
+					<font fontName="Arial" size="5" isBold="true" pdfFontName="Helvetica-Bold" isPdfEmbedded="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{vorstand2}]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="false">
+				<reportElement key="textField" x="0" y="54" width="99" height="10" isRemoveLineWhenBlank="true" forecolor="#000000" uuid="6a0114cb-171d-4deb-9f5e-820bd379e52b"/>
+				<box>
+					<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="0.0" lineColor="#000000"/>
+					<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement verticalAlignment="Middle" markup="none">
+					<font fontName="Arial" size="5" isBold="true" pdfFontName="Helvetica-Bold" isPdfEmbedded="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{konto5}]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="false">
+				<reportElement key="textField" x="172" y="15" width="78" height="10" isRemoveLineWhenBlank="true" forecolor="#000000" uuid="b35439ab-6424-4979-9b1c-1c6adebffa96"/>
+				<box>
+					<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="0.0" lineColor="#000000"/>
+					<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement verticalAlignment="Middle" markup="none">
+					<font fontName="Arial" size="5" isBold="true" isUnderline="false" pdfFontName="Helvetica-Bold" isPdfEmbedded="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{ybankbez2}]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="false">
+				<reportElement key="textField" x="103" y="28" width="65" height="10" isRemoveLineWhenBlank="true" forecolor="#000000" uuid="89e4dacd-da76-432a-8b08-cb9c91d767ef"/>
+				<box>
+					<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="0.0" lineColor="#000000"/>
+					<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement verticalAlignment="Middle" markup="none">
+					<font fontName="Arial" size="5" isBold="true" pdfFontName="Helvetica-Bold" isPdfEmbedded="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{vorstand3}]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="false">
+				<reportElement key="textField" x="0" y="41" width="99" height="10" isRemoveLineWhenBlank="true" forecolor="#000000" uuid="53668c45-b8de-4a54-b9dd-fb5e5ecd0b03"/>
+				<box>
+					<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="0.0" lineColor="#000000"/>
+					<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement verticalAlignment="Middle" markup="none">
+					<font fontName="Arial" size="5" isBold="true" pdfFontName="Helvetica-Bold" isPdfEmbedded="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{konto3}]]></textFieldExpression>
+			</textField>
+			<line>
+				<reportElement key="line" positionType="FixRelativeToBottom" mode="Transparent" x="0" y="39" width="515" height="1" forecolor="#000000" backcolor="#FFFFFF" uuid="26e382e3-d5dd-4cd0-8323-ec663d710fcd"/>
+				<graphicElement fill="Solid">
+					<pen lineWidth="0.25" lineStyle="Solid"/>
+				</graphicElement>
+			</line>
+			<line>
+				<reportElement key="line" positionType="FixRelativeToBottom" mode="Transparent" x="0" y="52" width="515" height="1" forecolor="#000000" backcolor="#FFFFFF" uuid="a4fc008e-7975-43ce-8b93-c7d7812d073d"/>
+				<graphicElement fill="Solid">
+					<pen lineWidth="0.25" lineStyle="Solid"/>
+				</graphicElement>
+			</line>
+			<textField>
+				<reportElement key="textField" x="172" y="28" width="78" height="10" isRemoveLineWhenBlank="true" uuid="6c25d5c9-85f6-48f5-b9cd-4b40644cdc8f"/>
+				<textElement verticalAlignment="Middle" markup="none">
+					<font fontName="Arial" size="5" isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{ybankbez3}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement key="textField" x="172" y="41" width="78" height="10" isRemoveLineWhenBlank="true" uuid="761da73a-6b2d-4e23-92a0-22da9b7b7939"/>
+				<textElement verticalAlignment="Middle" markup="none">
+					<font fontName="Arial" size="5" isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{ybankbez4}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement key="textField" x="172" y="54" width="78" height="10" isRemoveLineWhenBlank="true" uuid="a9e00027-fc94-40a4-817d-1fa2906835be"/>
+				<textElement verticalAlignment="Middle" markup="none">
+					<font fontName="Arial" size="5" isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{ybankbez5}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="250" y="2" width="100" height="9" uuid="a146029a-8aac-4fbc-a0ae-9add57e36ce0"/>
+				<textElement verticalAlignment="Middle">
+					<font fontName="Arial" size="5" isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{blz1}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="250" y="15" width="100" height="10" uuid="8f456ea4-b4da-4255-b0c1-b3fb7f66c6d9"/>
+				<textElement verticalAlignment="Middle">
+					<font fontName="Arial" size="5" isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{blz2}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="250" y="28" width="100" height="10" uuid="8eac6456-d23f-42d4-97ec-571b4c2cbcd0"/>
+				<textElement verticalAlignment="Middle">
+					<font fontName="Arial" size="5" isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{blz3}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="250" y="41" width="100" height="10" uuid="3afbea28-fbc6-4a5e-b62a-1f62e21571b2"/>
+				<textElement verticalAlignment="Middle">
+					<font fontName="Arial" size="5" isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{blz4}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="250" y="54" width="100" height="10" uuid="298d619b-38da-4dee-a60f-61f275079842"/>
+				<textElement verticalAlignment="Middle">
+					<font fontName="Arial" size="5" isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{blz5}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="350" y="2" width="60" height="9" uuid="b9183075-2cfc-44db-84ad-f9b062572af9"/>
+				<textElement verticalAlignment="Middle">
+					<font fontName="Arial" size="5" isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{bic1}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="350" y="15" width="60" height="10" uuid="66c01d44-882b-4871-a5db-a14a9c11a8dc"/>
+				<textElement verticalAlignment="Middle">
+					<font fontName="Arial" size="5" isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{bic2}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="350" y="28" width="60" height="10" uuid="3dabb940-95d4-4955-b13f-82264dfa7f6d"/>
+				<textElement verticalAlignment="Middle">
+					<font fontName="Arial" size="5" isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{bic3}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="350" y="41" width="60" height="10" uuid="7512d785-d2b6-4bd6-94bd-afea25720c91"/>
+				<textElement verticalAlignment="Middle">
+					<font fontName="Arial" size="5" isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{bic4}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="350" y="54" width="60" height="10" uuid="0c72bf10-4f75-4665-8b73-e84f83081645"/>
+				<textElement verticalAlignment="Middle">
+					<font fontName="Arial" size="5" isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{bic5}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="410" y="2" width="105" height="9" uuid="253c31ff-a06d-4417-9665-17ae2c84db14"/>
+				<textElement verticalAlignment="Middle">
+					<font fontName="Arial" size="5" isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{iban1}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="410" y="15" width="105" height="10" uuid="1fba5af7-a551-44ce-840d-c40581f86532"/>
+				<textElement verticalAlignment="Middle">
+					<font fontName="Arial" size="5" isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{iban2}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="410" y="28" width="105" height="10" uuid="482fc513-8bc4-40c2-9612-18a401bcacbb"/>
+				<textElement verticalAlignment="Middle">
+					<font fontName="Arial" size="5" isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{iban3}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="410" y="41" width="105" height="10" uuid="756427d3-392e-4bbc-abb8-1b2f5a2987e4"/>
+				<textElement verticalAlignment="Middle">
+					<font fontName="Arial" size="5" isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{iban4}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="410" y="54" width="105" height="10" uuid="043fe2f8-ea61-4973-86bc-fcfcad69dce8"/>
+				<textElement verticalAlignment="Middle">
+					<font fontName="Arial" size="5" isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{iban5}]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="false">
+				<reportElement key="textField" x="103" y="41" width="65" height="10" isRemoveLineWhenBlank="true" forecolor="#000000" uuid="4a896383-f1aa-4a52-903d-56026030f9d9"/>
+				<box>
+					<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="0.0" lineColor="#000000"/>
+					<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement verticalAlignment="Middle" markup="none">
+					<font fontName="Arial" size="5" isBold="true" pdfFontName="Helvetica-Bold" isPdfEmbedded="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{vorstand4}]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="false">
+				<reportElement key="textField" x="103" y="54" width="65" height="10" isRemoveLineWhenBlank="true" forecolor="#000000" uuid="e38bf570-a798-4759-9525-5636b04180cb"/>
+				<box>
+					<topPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="0.0" lineColor="#000000"/>
+					<rightPen lineWidth="0.0" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement verticalAlignment="Middle" markup="none">
+					<font fontName="Arial" size="5" isBold="true" pdfFontName="Helvetica-Bold" isPdfEmbedded="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{vorstand5}]]></textFieldExpression>
+			</textField>
+		</band>
+	</pageFooter>
+	<summary>
+		<band splitType="Stretch"/>
+	</summary>
+</jasperReport>
