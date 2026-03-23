@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Created with Jaspersoft Studio version 6.1.0.final using JasperReports Library version 6.1.0  -->
-<!-- 2023-08-25T09:35:11 -->
+<!-- Created with Jaspersoft Studio version 7.0.1.final using JasperReports Library version 6.0.0  -->
 <jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="BKOPF.PARAM" pageWidth="595" pageHeight="841" columnWidth="505" leftMargin="68" rightMargin="22" topMargin="14" bottomMargin="22" uuid="0b41964b-aba6-40d0-b2b7-9cdc8bd870bd">
 	<property name="ireport.scriptlethandling" value="0"/>
 	<property name="ireport.encoding" value="UTF-8"/>
@@ -167,6 +166,8 @@
 	<field name="txtbsftextbenart" class="java.lang.String">
 		<fieldDescription><![CDATA[]]></fieldDescription>
 	</field>
+	<field name="txtvzweck" class="java.lang.String"/>
+	<field name="vzweck" class="java.lang.String"/>
 	<variable name="istgedruckt1" class="java.lang.Boolean" calculation="System"/>
 	<variable name="istgedruckt2" class="java.lang.Boolean" calculation="System"/>
 	<variable name="masterNewPage" class="java.lang.Integer" resetType="Page" calculation="Count">
@@ -248,14 +249,6 @@
 					</textElement>
 					<textFieldExpression><![CDATA[$V{istgedruckt2}.booleanValue() ? $F{versandansch} : null]]></textFieldExpression>
 				</textField>
-				<subreport isUsingCache="true">
-					<reportElement key="subreport-3" mode="Transparent" x="265" y="68" width="240" height="72" forecolor="#000000" backcolor="#FFFFFF" uuid="15435799-ee64-4a61-9645-8992238997cd">
-						<printWhenExpression><![CDATA[new Boolean($F{ekvk}.equals("3") && $F{vtyp}.equals("4") && !$F{rechansch}.equals(""))]]></printWhenExpression>
-					</reportElement>
-					<dataSourceExpression><![CDATA[((de.abas.erp.print.core.jasper.data.ABASXmlDataSource) $P{REPORT_DATA_SOURCE}).dataSource($F{datasource}, 0, "IBKOPFADRESSE3")]]></dataSourceExpression>
-					<returnValue subreportVariable="istgedruckt" toVariable="istgedruckt2"/>
-					<subreportExpression><![CDATA["jasper/layoutstyles/st/ADRESSE.VAR.jasper"]]></subreportExpression>
-				</subreport>
 				<textField evaluationTime="Group" evaluationGroup="Adresse" pattern="" isBlankWhenNull="true">
 					<reportElement key="rechansch" mode="Transparent" x="265" y="50" width="240" height="17" isRemoveLineWhenBlank="true" forecolor="#000002" backcolor="#FFFFFF" uuid="04dfe6ca-5bf0-4fb1-8f57-318221e2f985">
 						<printWhenExpression><![CDATA[new Boolean($F{ekvk}.equals("3") && $F{vtyp}.equals("4") && !$F{rechansch}.equals(""))]]></printWhenExpression>
@@ -271,6 +264,19 @@
 						<paragraph lineSpacing="Single"/>
 					</textElement>
 					<textFieldExpression><![CDATA[$V{istgedruckt2}.booleanValue() ? $F{rechansch} : null]]></textFieldExpression>
+				</textField>
+				<textField>
+					<reportElement x="-68" y="80" width="595" height="60" forecolor="#FF0000" uuid="d7fd9f7e-9245-4e04-8661-c6e579bf65d4">
+						<printWhenExpression><![CDATA[new Boolean(!$F{vzweck}.equals(""))]]></printWhenExpression>
+					</reportElement>
+					<box>
+						<topPen lineWidth="1.0" lineStyle="Solid"/>
+						<bottomPen lineWidth="1.0" lineStyle="Solid"/>
+					</box>
+					<textElement textAlignment="Center" verticalAlignment="Middle">
+						<font fontName="Arial" size="32" isBold="true"/>
+					</textElement>
+					<textFieldExpression><![CDATA[$F{vzweck}]]></textFieldExpression>
 				</textField>
 			</band>
 		</groupHeader>
